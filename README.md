@@ -5,37 +5,52 @@
 > **Repositorio:** https://github.com/rbejaranofigueroa/PrintLab3D
 
 ## Mapa de navegación (sitemap)
-TODO Zoe: insertar sitemap visual. Estructura: Inicio → Producto, Sobre nosotros, Equipo (→ Sergio, Zoe, Nicol, Rodrigo), Blog, Socios, FAQ/Legal y Contacto.
+TODO Zoe: insertar sitemap visual. Estructura: Inicio → Producto, Sobre nosotros, Equipo (→ Sergio, Zoe, Nicole, Rodrigo), Blog, Socios, FAQ/Legal y Contacto.
 
 # Documento de Diseño Detallado (DDD)
 
 ## 1. Diseño del producto
-TODO Nicol: producto/servicio, problema, usuarios, propuesta de valor y modelo de negocio/planes.
+TODO Nicole: producto/servicio, problema, usuarios, propuesta de valor y modelo de negocio/planes.
 
 ## 2. Criterios de asignación de roles
 | Integrante | Rol | Justificación |
 |---|---|---|
 | Sergio | CMO | TODO habilidades/intereses |
 | Zoe | UX/UI Lead | TODO |
-| Nicol | CPO | TODO |
-| Rodrigo | CTO | TODO |
+| Nicole | CPO | TODO |
+| Rodrigo | CTO | Programo desde los 11 años (C#, Python y C++) y tengo experiencia en diseño 3D y en diseño y desarrollo de videojuegos, por lo que asumí la coordinación técnica: creación y organización del repositorio, estructura HTML, integración de las páginas del equipo y publicación con GitHub Pages. |
 
 ## 3. Tecnologías utilizadas
-- **HTML5:** estructura y contenido de cada página.
-- **CSS3:** hoja global `css/style.css` compartida por todo el sitio (Zoe).
-- **JavaScript:** menú adaptativo y validación del formulario en el cliente, sin servidor.
-- **Git/GitHub + GitHub Pages:** control de versiones colaborativo y publicación.
-TODO cada integrante: aprendizajes de su parte.
+- **HTML5:** estructura y contenido de cada página. Usamos etiquetas semánticas (`header`, `nav`, `main`, `footer`, `section`, `article`) y una cabecera, un menú y un pie comunes para mantener la coherencia entre páginas.
+- **CSS3:** hoja global `css/style.css` compartida por todo el sitio (Zoe), con variables de color y diseño adaptable a móvil y ordenador.
+- **JavaScript:** menú adaptativo para pantallas pequeñas, año automático en el pie y validación del formulario de contacto en el cliente, sin servidor ni base de datos.
+- **Git y GitHub:** control de versiones colaborativo. Cada integrante trabaja desde su propia cuenta y registra sus avances en commits diferenciados, haciendo *pull* antes de trabajar para descargar los cambios de los compañeros y *push* para subir los suyos.
+- **GitHub Pages:** publicación de la web desde la rama `main`, accesible en https://rbejaranofigueroa.github.io/PrintLab3D/
+- **Visual Studio Code y GitHub Desktop:** edición del código y gestión visual de commits, *pulls* y *pushes*.
+
+Aprendizaje (Rodrigo): esta práctica ha sido mi primer contacto con Git y GitHub en un proyecto en equipo. He aprendido el ciclo de trabajo completo (clonar, editar, *commit*, *pull*, *push*), cómo se resuelve la situación en la que el repositorio remoto tiene commits que aún no están en local, y cómo se despliega una web estática con GitHub Pages. También he comprobado la importancia de las rutas relativas (`../` desde `public/`) y de respetar las mayúsculas y minúsculas en los nombres de archivo, porque GitHub Pages sí las distingue.
+
+TODO resto del equipo: aprendizajes de cada uno.
 
 ## 4. Selección de socios
 TODO Sergio: por qué se eligieron las 4+ empresas y qué aportan al ecosistema.
 
 ## 5. Descripción del trabajo realizado
 TODO entre todos: organización, reparto de tareas y proceso.
+
 Arquitectura (Rodrigo): `index.html` y `404.html` en la raíz; páginas secundarias y perfiles en `public/`; estilos en `css/`; scripts en `js/`; imágenes en `images/`; documentos en `docs/`; datos en `data/`. Las rutas de `public/` usan `../` para volver a la raíz, requisito para que los enlaces funcionen igual en local y en GitHub Pages.
 
+Parte técnica (Rodrigo): creé el repositorio público `PrintLab3D`, añadí como colaborador al profesor (`hectormolgar`) y subí la estructura inicial del proyecto con la página de inicio y la plantilla común de navegación. Después activé GitHub Pages para publicar la web, desarrollé la página de preguntas frecuentes, aviso legal y política de privacidad, y mi página de perfil con fotografía real. Mi función como CTO también incluye coordinar la integración de las páginas de cada integrante y comprobar que enlaces, imágenes y rutas funcionan en la URL pública.
+
 ## 6. Problemas encontrados durante el desarrollo
-TODO: problema → causa → solución (incluir despliegue en GitHub Pages).
+- **El repositorio no se veía desde fuera (error 404).** Al crear el repositorio quedó como privado, y GitHub muestra un 404 a quien no tiene acceso, como si no existiera. Lo solucioné cambiando la visibilidad a público en *Settings → General → Danger Zone → Change visibility*, requisito de la práctica.
+- **GitHub Pages devolvía 404 tras activarlo.** La primera vez que accedimos a la URL pública, el sitio aún no respondía. Era el tiempo de despliegue: GitHub Pages tarda unos minutos en publicar la web la primera vez y en reflejar cada *push*, por lo que aprendimos a esperar y recargar antes de dar un cambio por fallido.
+- **No podía hacer *push* de mi commit de la FAQ.** GitHub Desktop avisaba de que la rama `main` tenía en GitHub dos commits que no existían en mi ordenador (creados al configurar Pages). La solución fue hacer *pull* primero para descargarlos y fusionarlos con mi commit, y después *push*. De ahí la norma que seguimos en el equipo: *pull* antes de trabajar y antes de subir cambios.
+- **Un archivo personal se subió al repositorio por error.** En la subida inicial incluí una guía de trabajo personal que no formaba parte de la entrega. Lo retiré en un commit posterior, junto con la publicación de mi página de perfil, y desde entonces reviso la lista de cambios de GitHub Desktop antes de cada commit.
+- **El rediseño de mi perfil se veía sin estilos tras publicarlo.** El HTML nuevo ya estaba en la web, pero el navegador seguía usando la copia en caché del CSS anterior. Comprobé que el archivo publicado en el servidor ya contenía los estilos nuevos y que el problema era la caché (GitHub Pages la renueva cada pocos minutos); con una recarga forzada (Ctrl+F5) o en ventana de incógnito el diseño se veía correctamente.
+- **Riesgo de enlaces e imágenes rotas por rutas y mayúsculas.** Al estar las páginas secundarias en `public/`, las rutas a CSS, JavaScript e imágenes deben empezar por `../`. Además, GitHub Pages distingue mayúsculas y minúsculas en los nombres de archivo, así que acordamos nombres en minúsculas (por ejemplo, `images/rodrigo.jpg`) y comprobamos cada página en la URL pública tras subirla.
 
 ## 7. Conclusiones
 TODO entre todos: producto, colaboración, decisiones técnicas y aprendizajes.
+
+Conclusión (Rodrigo): el mayor aprendizaje de la práctica ha sido trabajar como lo haría un equipo de desarrollo real: repartir responsabilidades por roles, mantener el proyecto siempre publicado y operativo, y registrar cada avance en el historial de Git. Empecé sin saber crear un repositorio y termino coordinando la integración técnica de una web completa publicada en internet, lo que me ha dado una visión práctica de cómo se organiza el desarrollo de software en equipo.
