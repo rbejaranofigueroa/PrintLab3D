@@ -1,0 +1,18 @@
+/* TODO Zoe (UX/UI): definir identidad visual definitiva.
+   Base mínima de Rodrigo para que la estructura ya sea navegable. */
+:root{--bg:#f7f7f5;--surface:#fff;--text:#1c1e21;--muted:#5b6068;--accent:#e85d04;--border:#e2e2de}
+*{box-sizing:border-box} body{margin:0;font-family:system-ui,sans-serif;background:var(--bg);color:var(--text);line-height:1.6}
+main{max-width:1000px;margin:0 auto;padding:2rem 1rem 4rem}
+.site-header{display:flex;flex-wrap:wrap;gap:1rem;align-items:center;justify-content:space-between;padding:1rem;background:var(--surface);border-bottom:1px solid var(--border)}
+.logo{font-weight:800;color:var(--text);text-decoration:none}.logo span{color:var(--accent)}
+.site-nav{display:flex;flex-wrap:wrap;gap:1rem;align-items:center}.site-nav a{color:var(--text);text-decoration:none}
+.menu-toggle{display:none}
+.hero{padding:3rem 0}.eyebrow{color:var(--accent);font-weight:700;text-transform:uppercase}
+.grid{display:grid;grid-template-columns:repeat(auto-fit,minmax(220px,1fr));gap:1rem;margin:1.5rem 0}
+.card{background:var(--surface);border:1px solid var(--border);border-radius:12px;padding:1.25rem}
+.btn{display:inline-block;background:var(--accent);color:#fff!important;padding:.6rem 1rem;border-radius:8px;border:0;cursor:pointer;text-decoration:none}
+.btn-secondary{background:var(--text)}
+label{display:block;margin:1rem 0} input,select,textarea{display:block;width:100%;padding:.6rem;margin-top:.3rem}
+.site-footer{padding:2rem 1rem;text-align:center;color:var(--muted);border-top:1px solid var(--border)}
+img{max-width:100%;height:auto;border-radius:12px}
+@media(max-width:700px){.menu-toggle{display:block}.site-nav{display:none;width:100%;flex-direction:column;align-items:flex-start}.site-nav.open{display:flex}}

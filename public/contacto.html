@@ -1,0 +1,47 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <meta name="description" content="Solicita información o una demostración de PrintLab 3D.">
+  <title>Contacto | PrintLab 3D</title>
+  <link rel="stylesheet" href="../css/style.css">
+</head>
+<body>
+<header class="site-header">
+  <a class="logo" href="../index.html">PrintLab <span>3D</span></a>
+  <button class="menu-toggle" aria-expanded="false" aria-controls="menu">Menú</button>
+  <nav id="menu" class="site-nav">
+    <a href="../index.html">Inicio</a>
+    <a href="producto.html">Producto</a>
+    <a href="sobre-nosotros.html">Sobre nosotros</a>
+    <a href="equipo.html">Equipo</a>
+    <a href="blog.html">Blog</a>
+    <a href="socios.html">Socios</a>
+    <a href="faq.html">FAQ</a>
+    <a class="btn" href="contacto.html">Contacto</a>
+  </nav>
+</header>
+<main>
+
+  <!-- Responsable: Nicol (CPO): validación JS y mensajes de error/confirmación -->
+  <h1>Contacto</h1>
+  <form id="contact-form" novalidate>
+    <label>Nombre <input name="nombre" required></label>
+    <label>Email <input name="email" type="email" required></label>
+    <label>Tipo de consulta
+      <select name="tipo"><option>Información</option><option>Presupuesto</option><option>Demostración</option><option>Colaboración</option></select>
+    </label>
+    <label>Mensaje <textarea name="mensaje" rows="5" required></textarea></label>
+    <button class="btn" type="submit">Enviar</button>
+    <p id="form-feedback" role="status" aria-live="polite"></p>
+  </form>
+
+</main>
+<footer class="site-footer">
+  <p>© <span data-year></span> PrintLab 3D — Startup ficticia creada para la Práctica 2.</p>
+  <p><a href="faq.html#legal">Aviso legal</a> · <a href="faq.html#privacidad">Privacidad</a> · <a href="contacto.html">Contacto</a></p>
+</footer>
+<script src="../js/main.js"></script>
+</body>
+</html>
