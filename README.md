@@ -33,7 +33,16 @@ Aprendizaje (Rodrigo): esta práctica ha sido mi primer contacto con Git y GitHu
 TODO resto del equipo: aprendizajes de cada uno.
 
 ## 4. Selección de socios
-TODO Sergio: por qué se eligieron las 4+ empresas y qué aportan al ecosistema.
+La elección de las empresas que forman el ecosistema de **PrintLab 3D** responde a un criterio de **complementariedad tecnológica y comercial**: en lugar de depender de un único fabricante, se han seleccionado referentes reales capaces de cubrir las distintas necesidades de un servicio de impresión 3D bajo demanda (software abierto, rapidez de fabricación, acabados industriales, integración corporativa y conexión con la industria española).
+
+- **Prusa Research** (`https://www.prusa3d.com/`): fabricante checo referente en impresión FDM de código abierto y desarrollador de **PrusaSlicer**, un software gratuito y open source que sirve como base para buena parte de los laminadores actuales del sector. Aporta fiabilidad, mantenimiento accesible y respaldo en estándares abiertos, evitando la dependencia de un ecosistema cerrado.
+- **Bambu Lab** (`https://bambulab.com/`): empresa especializada en impresoras FDM de alta velocidad con calibración automatizada (nivelación, compensación de vibraciones y control de flujo) y sistemas multicolor/multimaterial AMS. Para PrintLab 3D representa la capacidad de acelerar entregas, reducir fallos de impresión y responder a encargos en lotes pequeños con costes competitivos.
+- **Formlabs** (`https://formlabs.com/es/`): líder en impresión profesional de resina (MSLA/SLA) y sinterizado selectivo por láser (SLS) con materiales técnicos avanzados, polvos de ingeniería y soporte abierto para materiales de terceros. Aporta la precisión y las propiedades mecánicas necesarias para ampliar la oferta hacia clientes B2B, ingeniería, prototipado avanzado e incluso aplicaciones médicas biocompatibles.
+- **UltiMaker** (`https://ultimaker.com/`): referente en soluciones corporativas gracias a **UltiMaker Cura Enterprise**, preparado para el despliegue en organizaciones, la gestión en la nube (*Digital Factory*) y la conversión directa de formatos CAD industriales (STEP, STP e IGES). Aporta el puente profesional entre el archivo técnico de un cliente empresarial y la fabricación repetible.
+- **Meltio** *(opcional — expansión futura)* (`https://meltio3d.com/`): empresa española de Linares (Jaén) experta en impresión 3D de metal mediante hilo sólido y láser. Su inclusión aporta visión de crecimiento a medio plazo hacia piezas metálicas de alto valor añadido e impulsa el vínculo con la innovación tecnológica nacional.
+- **ADDIMAT** *(opcional — ecosistema sectorial)* (`https://www.addimat.es/`): Asociación Española de Tecnologías de Fabricación Aditiva y 3D, integrada en AFM Cluster. Representa el entorno institucional y empresarial español del sector, aportando oportunidades de cooperación, formación especializada, visibilidad comercial y acceso a redes de internacionalización.
+
+**Valor conjunto para la startup:** este ecosistema aporta credibilidad ante clientes e inversores, demuestra conocimiento real del sector de la fabricación aditiva y cubre tanto a usuarios particulares o estudiantes (coste y rapidez en FDM) como a empresas e industrias (precisión en resina, polvo SLS, CAD profesional y proyección en metal).
 
 ## 5. Descripción del trabajo realizado
 TODO entre todos: organización, reparto de tareas y proceso.
