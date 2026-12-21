@@ -5,7 +5,7 @@
 > **Repositorio:** https://github.com/rbejaranofigueroa/PrintLab3D
 
 ## Mapa de navegación (sitemap)
-TODO Zoe: insertar sitemap visual. Estructura: Inicio → Producto, Sobre nosotros, Equipo (→ Sergio, Zoe, Nicole, Rodrigo), Blog, Socios, FAQ/Legal y Contacto.
+TODO Zoe: he realizado el mapa de navegación de la web para mostrar como están organizadas las diferentes páginas y cómo se puede acceder a ellas, incluyendo los perfiles de las personas del equipo.
 
 # Documento de Diseño Detallado (DDD)
 
@@ -16,7 +16,7 @@ TODO Nicole: producto/servicio, problema, usuarios, propuesta de valor y modelo 
 | Integrante | Rol | Justificación |
 |---|---|---|
 | Sergio | CMO | No tengo experiencia real en el mundo del marketing, más si es cierto que creo que tengo la capacidad de poder crear una web relativamente atractiva en la que un consumidor pudiera estar interesado en comprar y/o invertir|
-| Zoe | UX/UI Lead | TODO habilidades/intereses|
+| Zoe | UX/UI Lead | Aunque todavía tengo poca experiencia programando ya había trabajado antes en la creación de páginas web. Me interesa especialmente el diseño y la parte visual y esta práctica me ha permitido seguir aprendiendo y mejorar mis conocimientos de HTML y CSS.|
 | Nicole | CPO | TODO |
 | Rodrigo | CTO | Programo desde los 11 años (C#, Python y C++) y tengo experiencia en diseño 3D y en diseño y desarrollo de videojuegos, por lo que asumí la coordinación técnica: creación y organización del repositorio, estructura HTML, integración de las páginas del equipo y publicación con GitHub Pages. |
 
@@ -32,6 +32,8 @@ Aprendizaje (Rodrigo): esta práctica ha sido mi primer contacto con Git y GitHu
 
 Aprendizaje (Sergio): en esta práctica he reforzado HTML5 semántico (uso de `article`, `section`, `time` y atributos de accesibilidad), la organización de un proyecto web estático usando rutas relativas (`../`) desde `public/` y la interacción en cliente con JavaScript para filtrar contenidos. También he aprendido a trabajar de forma incremental con Git, GitHub y Visual Studio Code (clonar, hacer *pull* previo, editar, *commit* y *push*), y a comprobar siempre los cambios en la URL real de GitHub Pages teniendo en cuenta la sensibilidad a mayúsculas y minúsculas.
 TODO resto del equipo: aprendizajes de cada uno.
+
+Aprendizaje (Zoe): durante esta práctica he aprendido a trabajar en un proyecto compartido, organizando mis cambios y teniendo en cuenta el trabajo de mis compañeros. También he aprendido a utilizar mejor GitHub Desktop, especialmente a la hora de revisar los cambios, hacer commits y sincronizar el repositorio con pull y push. Por otro lado, he podido mejorar mi forma de organizar una página web y comprobar que el diseño funcione correctamente en diferentes dispositivos.
 
 ## 4. Selección de socios
 La elección de las empresas que forman el ecosistema de **PrintLab 3D** responde a un criterio de **complementariedad tecnológica y comercial**: en lugar de depender de un único fabricante, se han seleccionado referentes reales capaces de cubrir las distintas necesidades de un servicio de impresión 3D bajo demanda (software abierto, rapidez de fabricación, acabados industriales, integración corporativa y conexión con la industria española).
@@ -54,6 +56,8 @@ Arquitectura (Rodrigo): `index.html` y `404.html` en la raíz; páginas secundar
 
 Parte técnica (Rodrigo): creé el repositorio público `PrintLab3D`, añadí como colaborador al profesor (`hectormolgar`) y subí la estructura inicial del proyecto con la página de inicio y la plantilla común de navegación. Después activé GitHub Pages para publicar la web, desarrollé la página de preguntas frecuentes, aviso legal y política de privacidad, y mi página de perfil con fotografía real. Mi función como CTO también incluye coordinar la integración de las páginas de cada integrante y comprobar que enlaces, imágenes y rutas funcionan en la URL pública.
 
+(aporte de Zoe): Me encargué de la parte visual de la web, trabajando en la hoja de estilos global (`css/style.css`) para mantener un diseño parecido en todas las páginas. También realicé la página del equipo (`public/equipo.html`), organizando los perfiles de los integrantes mediante tarjetas, y añadí un mapa de navegación visual en la página principal (`index.html`) para mostrar cómo se estructura la web. Además, incorporé una imagen de una impresora 3D en la página principal y comprobé que los elementos se vieran correctamente tanto en ordenador como en móvil. Por último, desarrollé mi perfil personal (`public/zoe.html`) con mi presentación, fotografía y enlaces.
+
 ## 6. Problemas encontrados durante el desarrollo
 - **El repositorio no se veía desde fuera (error 404).** Al crear el repositorio quedó como privado, y GitHub muestra un 404 a quien no tiene acceso, como si no existiera. Lo solucioné cambiando la visibilidad a público en *Settings → General → Danger Zone → Change visibility*, requisito de la práctica.
 - **GitHub Pages devolvía 404 tras activarlo.** La primera vez que accedimos a la URL pública, el sitio aún no respondía. Era el tiempo de despliegue: GitHub Pages tarda unos minutos en publicar la web la primera vez y en reflejar cada *push*, por lo que aprendimos a esperar y recargar antes de dar un cambio por fallido.
@@ -68,3 +72,5 @@ TODO entre todos: producto, colaboración, decisiones técnicas y aprendizajes.
 Conclusión (Sergio): esta práctica me ha permitido entender cómo la parte técnica y la estrategia de negocio se retroalimentan en una startup. Un buen desarrollo web pierde impacto si no comunica con claridad por qué merece la pena el producto y en qué ecosistema se apoya. Trabajar con Git en equipo me obligó además a ser más ordenado con las rutas, los nombres de archivo y los commits antes de cada entrega.
 
 Conclusión (Rodrigo): el mayor aprendizaje de la práctica ha sido trabajar como lo haría un equipo de desarrollo real: repartir responsabilidades por roles, mantener el proyecto siempre publicado y operativo, y registrar cada avance en el historial de Git. Empecé sin saber crear un repositorio y termino coordinando la integración técnica de una web completa publicada en internet, lo que me ha dado una visión práctica de cómo se organiza el desarrollo de software en equipo.
+
+Conclusión (Zoe): esta práctica me ha permitido aprender cómo se desarrolla una página web trabajando en equipo y cómo el diseño influye en la forma en la que los usuarios utilizan una web. He podido mejorar mis conocimientos de HTML y CSS, probar diferentes formas de organizar los elementos y adaptar el diseño para que funcione tanto en ordenador como en móvil. También he aprendido la importancia de coordinarse con los demás integrantes y de tener en cuenta el trabajo de todos para conseguir que las diferentes partes de la web tengan una apariencia coherente. En general, ha sido una experiencia que me ha ayudado a ganar confianza y a seguir aprendiendo sobre desarrollo web.
