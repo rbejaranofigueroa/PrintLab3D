@@ -160,14 +160,12 @@ button:focus-visible {
     grid-template-columns: repeat(2, 1fr);
     gap: 20px;
 }
-
 .team-section .card {
     background: white;
     padding: 25px;
     border: 1px solid #e2e2e2;
     border-radius: 12px;
 }
-
 .team-section .card h2 {
     margin-top: 0;
 }
@@ -176,11 +174,9 @@ button:focus-visible {
     color:#1c1e21;
     text-decoration: none;
 }
-
 .team-section .card a:hover {
     color:#e85d04;
 }
-
 .team-section .card strong {
     color:#e85d04;
 }
@@ -214,7 +210,6 @@ button:focus-visible {
     text-decoration: none;
     font-weight:bold;
 }
-
 .sitemap-pages,
 .sitemap-people {
     display:flex;
@@ -223,7 +218,6 @@ button:focus-visible {
     gap:12px;
     margin-top:25px;
 }
-
 .sitemap-pages a,
 .sitemap-team > a,
 .sitemap-people a {
@@ -235,7 +229,6 @@ button:focus-visible {
     color: #1c1e21;
     text-decoration: none;
 }
-
 .sitemap-team {
     margin-top:25px;
 }
@@ -244,8 +237,27 @@ button:focus-visible {
     background:#1c1e21;
     color:white;
 }
-
 .sitemap a:hover {
     border-color:#e85d04;
     color:#e85d04;
+}
+@media (max-width: 600px) {
+    .sitemap-section {
+        padding: 1.5rem 1rem;
+    }
+
+    .sitemap-pages,
+    .sitemap-people {
+        gap: 8px;
+    }
+
+    .sitemap-pages a,
+    .sitemap-people a {
+        padding: 10px 12px;
+        font-size: 14px;
+    }
+
+    .sitemap-home a {
+        padding: 12px 25px;
+    }
 }
