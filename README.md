@@ -15,8 +15,8 @@ TODO Nicole: producto/servicio, problema, usuarios, propuesta de valor y modelo 
 ## 2. Criterios de asignación de roles
 | Integrante | Rol | Justificación |
 |---|---|---|
-| Sergio | CMO | TODO habilidades/intereses |
-| Zoe | UX/UI Lead | TODO |
+| Sergio | CMO | No tengo experiencia real en el mundo del marketing, más si es cierto que creo que tengo la capacidad de poder crear una web relativamente atractiva en la que un consumidor pudiera estar interesado en comprar y/o invertir|
+| Zoe | UX/UI Lead | TODO habilidades/intereses|
 | Nicole | CPO | TODO |
 | Rodrigo | CTO | Programo desde los 11 años (C#, Python y C++) y tengo experiencia en diseño 3D y en diseño y desarrollo de videojuegos, por lo que asumí la coordinación técnica: creación y organización del repositorio, estructura HTML, integración de las páginas del equipo y publicación con GitHub Pages. |
 
