@@ -30,6 +30,7 @@ TODO Nicole: producto/servicio, problema, usuarios, propuesta de valor y modelo 
 
 Aprendizaje (Rodrigo): esta práctica ha sido mi primer contacto con Git y GitHub en un proyecto en equipo. He aprendido el ciclo de trabajo completo (clonar, editar, *commit*, *pull*, *push*), cómo se resuelve la situación en la que el repositorio remoto tiene commits que aún no están en local, y cómo se despliega una web estática con GitHub Pages. También he comprobado la importancia de las rutas relativas (`../` desde `public/`) y de respetar las mayúsculas y minúsculas en los nombres de archivo, porque GitHub Pages sí las distingue.
 
+Aprendizaje (Sergio): en esta práctica he reforzado HTML5 semántico (uso de `article`, `section`, `time` y atributos de accesibilidad), la organización de un proyecto web estático usando rutas relativas (`../`) desde `public/` y la interacción en cliente con JavaScript para filtrar contenidos. También he aprendido a trabajar de forma incremental con Git, GitHub y Visual Studio Code (clonar, hacer *pull* previo, editar, *commit* y *push*), y a comprobar siempre los cambios en la URL real de GitHub Pages teniendo en cuenta la sensibilidad a mayúsculas y minúsculas.
 TODO resto del equipo: aprendizajes de cada uno.
 
 ## 4. Selección de socios
@@ -47,6 +48,8 @@ La elección de las empresas que forman el ecosistema de **PrintLab 3D** respond
 ## 5. Descripción del trabajo realizado
 TODO entre todos: organización, reparto de tareas y proceso.
 
+(aporte de Sergio): Me encargué de definir la comunicación orientada al cliente en el área de socios (`public/socios.html`), mi perfil personal con fotografía real (`public/sergio.html`) y la sección de blog/novedades (`public/blog.html`) con filtrado dinámico en JavaScript (`js/blog-filter.js`), coordinándome con Zoe (UX/UI) para reutilizar la hoja global `css/style.css`, con Nicole (CPO) para alinear el mensaje de valor y con Rodrigo (CTO) para la integración de rutas y la publicación en GitHub Pages.
+
 Arquitectura (Rodrigo): `index.html` y `404.html` en la raíz; páginas secundarias y perfiles en `public/`; estilos en `css/`; scripts en `js/`; imágenes en `images/`; documentos en `docs/`; datos en `data/`. Las rutas de `public/` usan `../` para volver a la raíz, requisito para que los enlaces funcionen igual en local y en GitHub Pages.
 
 Parte técnica (Rodrigo): creé el repositorio público `PrintLab3D`, añadí como colaborador al profesor (`hectormolgar`) y subí la estructura inicial del proyecto con la página de inicio y la plantilla común de navegación. Después activé GitHub Pages para publicar la web, desarrollé la página de preguntas frecuentes, aviso legal y política de privacidad, y mi página de perfil con fotografía real. Mi función como CTO también incluye coordinar la integración de las páginas de cada integrante y comprobar que enlaces, imágenes y rutas funcionan en la URL pública.
@@ -61,5 +64,7 @@ Parte técnica (Rodrigo): creé el repositorio público `PrintLab3D`, añadí co
 
 ## 7. Conclusiones
 TODO entre todos: producto, colaboración, decisiones técnicas y aprendizajes.
+
+Conclusión (Sergio): esta práctica me ha permitido entender cómo la parte técnica y la estrategia de negocio se retroalimentan en una startup. Un buen desarrollo web pierde impacto si no comunica con claridad por qué merece la pena el producto y en qué ecosistema se apoya. Trabajar con Git en equipo me obligó además a ser más ordenado con las rutas, los nombres de archivo y los commits antes de cada entrega.
 
 Conclusión (Rodrigo): el mayor aprendizaje de la práctica ha sido trabajar como lo haría un equipo de desarrollo real: repartir responsabilidades por roles, mantener el proyecto siempre publicado y operativo, y registrar cada avance en el historial de Git. Empecé sin saber crear un repositorio y termino coordinando la integración técnica de una web completa publicada en internet, lo que me ha dado una visión práctica de cómo se organiza el desarrollo de software en equipo.
