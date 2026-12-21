@@ -6,6 +6,28 @@ document.querySelector('.menu-toggle')?.addEventListener('click', (e) => {
 });
 document.querySelectorAll('[data-year]').forEach(el => el.textContent = new Date().getFullYear());
 
+const blogFilters = document.querySelector('.blog-filtros');
+if (blogFilters) {
+  const filterButtons = blogFilters.querySelectorAll('[data-filtro]');
+  const blogPosts = document.querySelectorAll('.post-card[data-categoria]');
+
+  filterButtons.forEach(button => {
+    button.addEventListener('click', () => {
+      const filter = button.dataset.filtro;
+
+      filterButtons.forEach(filterButton => {
+        const isActive = filterButton === button;
+        filterButton.classList.toggle('activo', isActive);
+        filterButton.setAttribute('aria-pressed', String(isActive));
+      });
+
+      blogPosts.forEach(post => {
+        post.hidden = filter !== 'todos' && post.dataset.categoria !== filter;
+      });
+    });
+  });
+}
+
 const profile = document.querySelector('.profile-page');
 const prefersReducedMotion = window.matchMedia('(prefers-reduced-motion: reduce)').matches;
 
