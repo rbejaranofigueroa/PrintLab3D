@@ -5,12 +5,14 @@
   <meta name="viewport" content="width=device-width, initial-scale=1.0">
   <meta name="description" content="Preguntas frecuentes, aviso legal y privacidad de PrintLab 3D.">
   <title>FAQ y legal | PrintLab 3D</title>
+  <link rel="icon" type="image/svg+xml" href="../images/favicon.svg">
   <link rel="stylesheet" href="../css/style.css">
 </head>
 <body>
+<a class="skip-link" href="#contenido">Saltar al contenido</a>
 <header class="site-header">
   <a class="logo" href="../index.html">PrintLab <span>3D</span></a>
-  <button class="menu-toggle" aria-expanded="false" aria-controls="menu">Menú</button>
+  <button class="menu-toggle" type="button" aria-label="Abrir o cerrar menú" aria-expanded="false" aria-controls="menu">Menú</button>
   <nav id="menu" class="site-nav">
     <a href="../index.html">Inicio</a>
     <a href="producto.html">Producto</a>
@@ -18,52 +20,62 @@
     <a href="equipo.html">Equipo</a>
     <a href="blog.html">Blog</a>
     <a href="socios.html">Socios</a>
-    <a href="faq.html">FAQ</a>
+    <a href="faq.html" aria-current="page">FAQ</a>
     <a class="btn" href="contacto.html">Contacto</a>
   </nav>
 </header>
-<main>
+<main id="contenido" tabindex="-1">
   <h1>Preguntas frecuentes</h1>
+  <label for="faq-search">Buscar en las preguntas</label>
+  <input type="search" id="faq-search" placeholder="Escribe una palabra, por ejemplo: materiales">
+  <p id="faq-no-results" hidden>No hay preguntas que coincidan con tu búsqueda.</p>
 
-  <details>
-    <summary>¿Qué es PrintLab 3D?</summary>
-    <p>PrintLab 3D es una startup ficticia de impresión 3D bajo demanda. Ayudamos a estudiantes, makers y pequeñas empresas a convertir un diseño digital en una pieza física sin necesidad de tener una impresora 3D propia.</p>
-  </details>
+  <section class="faq-list">
+    <details class="faq-item" id="faq-que-es">
+      <summary class="faq-question">¿Qué es PrintLab 3D?</summary>
+      <div class="faq-answer"><p>PrintLab 3D es una startup ficticia de impresión 3D bajo demanda. Ayudamos a estudiantes, makers y pequeñas empresas a convertir un diseño digital en una pieza física sin necesidad de tener una impresora 3D propia.</p></div>
+    </details>
 
-  <details>
-    <summary>¿Qué archivos puedo enviar para imprimir?</summary>
-    <p>Aceptamos archivos en formato STL y OBJ, los más habituales en impresión 3D. Si tu diseño está en otro formato o no sabes cómo exportarlo, escríbenos desde la página de <a href="contacto.html">contacto</a> y te orientamos. Antes de imprimir revisamos que el modelo sea válido y te avisamos si detectamos algún problema.</p>
-  </details>
+    <details class="faq-item" id="faq-archivos">
+      <summary class="faq-question">¿Qué archivos puedo enviar para imprimir?</summary>
+      <div class="faq-answer"><p>La simulación contempla archivos STL y OBJ, habituales en impresión 3D. Si tienes otro formato o dudas al exportarlo, puedes consultar desde <a href="contacto.html">contacto</a>. En un servicio real, el modelo se revisaría antes de imprimir.</p></div>
+    </details>
 
-  <details>
-    <summary>¿Y si no tengo el diseño hecho?</summary>
-    <p>No pasa nada. Cuéntanos qué necesitas y valoraremos si podemos ayudarte con el modelado o adaptando un diseño existente. El coste de ese trabajo se presupuestaría aparte, siempre antes de empezar.</p>
-  </details>
+    <details class="faq-item" id="faq-sin-diseno">
+      <summary class="faq-question">¿Y si no tengo el diseño hecho?</summary>
+      <div class="faq-answer"><p>Cuéntanos qué necesitas y podremos orientarte sobre el modelado o la adaptación de un diseño existente. Cualquier trabajo adicional se presupuestaría aparte antes de comenzar.</p></div>
+    </details>
 
-  <details>
-    <summary>¿Qué materiales ofrecéis?</summary>
-    <p>Trabajamos principalmente con PLA, ideal para prototipos y piezas decorativas, y PETG, más resistente para piezas funcionales. Si necesitas otro material o un acabado especial, pregúntanos y estudiaremos tu caso. Puedes ver más detalle en la página de <a href="producto.html">producto</a>.</p>
-  </details>
+    <details class="faq-item" id="faq-materiales">
+      <summary class="faq-question">¿Qué materiales ofrecéis?</summary>
+      <div class="faq-answer"><p>La estimación contempla PLA, adecuado para prototipos y piezas decorativas; PETG, para piezas que requieren mayor resistencia; y resina, para detalles finos. La disponibilidad y el acabado dependerían de cada diseño. Consulta la página de <a href="producto.html">producto</a> para más información.</p></div>
+    </details>
 
-  <details>
-    <summary>¿Cómo se calcula el precio?</summary>
-    <p>El precio depende del tamaño de la pieza, el material, el tiempo de impresión y el acabado que necesite. Por eso cada pedido se presupuesta de forma individual: envíanos tu diseño y te daremos un precio cerrado antes de imprimir, sin compromiso.</p>
-  </details>
+    <details class="faq-item" id="faq-precio">
+      <summary class="faq-question">¿Cómo se calcula el precio?</summary>
+      <div class="faq-answer"><p>Los planes simulados son Básico desde 15 €, Pro desde 35 € y Empresa con precio personalizado. El importe orientativo depende del tamaño, material, cantidad, acabado y plazo; puedes obtener una estimación en <a href="contacto.html">contacto</a>. Estos precios son académicos y no corresponden a una venta real.</p></div>
+    </details>
 
-  <details>
-    <summary>¿Cuánto tarda un pedido?</summary>
-    <p>Depende del tamaño y la complejidad de la pieza. Como orientación, los prototipos pequeños suelen estar listos en pocos días laborables. Al confirmar tu presupuesto te indicaremos un plazo estimado de entrega.</p>
-  </details>
+    <details class="faq-item" id="faq-plazo">
+      <summary class="faq-question">¿Cuánto tarda un pedido?</summary>
+      <div class="faq-answer"><p>Como referencia, el plazo normal es de 5–7 días laborables y la opción urgente es de 48 h. El plazo final dependería de la complejidad de la pieza y de la carga de trabajo.</p></div>
+    </details>
 
-  <details>
-    <summary>¿Qué pasa si mi pieza llega defectuosa?</summary>
-    <p>Si la pieza presenta un defecto de impresión, la repetimos sin coste o te devolvemos el importe. Solo tienes que escribirnos explicando el problema, a ser posible con una foto de la pieza.</p>
-  </details>
+    <details class="faq-item" id="faq-defecto">
+      <summary class="faq-question">¿Qué pasa si mi pieza llega defectuosa?</summary>
+      <div class="faq-answer"><p>PrintLab 3D es un proyecto académico ficticio y no procesa pedidos reales, por lo que no ofrece un servicio posventa. En un servicio real, las incidencias se revisarían caso por caso.</p></div>
+    </details>
 
-  <details>
-    <summary>¿Puedo pedir varias unidades o un pedido para mi empresa?</summary>
-    <p>Sí. Para series cortas o pedidos de empresa ofrecemos condiciones especiales. Consulta nuestros planes en la página de <a href="producto.html">producto</a> o pídenos un presupuesto a medida.</p>
-  </details>
+    <details class="faq-item" id="faq-empresas">
+      <summary class="faq-question">¿Puedo pedir varias unidades o un pedido para mi empresa?</summary>
+      <div class="faq-answer"><p>La propuesta contempla pedidos de varias unidades y un plan Empresa personalizado. Puedes consultar los planes en <a href="producto.html">producto</a> o solicitar una estimación orientativa en <a href="contacto.html">contacto</a>.</p></div>
+    </details>
+  </section>
+
+  <p>¿No encuentras tu respuesta? <a href="contacto.html">Pide tu presupuesto o escríbenos.</a></p>
+
+  <h2 id="condiciones">Condiciones de uso</h2>
+  <p>PrintLab 3D es una web académica y ficticia. Los precios son simulados y no hay venta ni pedidos reales. El usuario debe tener los derechos necesarios sobre cualquier diseño que enviaría para fabricar. No se aceptan diseños de piezas peligrosas o ilegales.</p>
 
   <h2 id="legal">Aviso legal</h2>
   <p>PrintLab 3D es una empresa ficticia creada con fines exclusivamente académicos, en el marco de la Práctica 2 de la asignatura Fundamentos de Ingeniería Informática. No realiza actividad comercial real, no vende productos y los precios o planes que puedan mostrarse en esta web son simulados.</p>
@@ -72,12 +84,13 @@
 
   <h2 id="privacidad">Política de privacidad</h2>
   <p>Esta web no utiliza cookies de seguimiento ni herramientas de analítica, y no recopila datos personales de sus visitantes.</p>
-  <p>El formulario de contacto funciona exclusivamente en tu navegador mediante JavaScript: los datos que escribas no se envían a ningún servidor ni quedan almacenados. Al pulsar «Enviar» solo verás un mensaje de confirmación simulado.</p>
+  <p>El formulario de contacto calcula una estimación en tu navegador: los datos que escribas no se envían a ningún servidor ni quedan almacenados.</p>
   <p>Las fotografías de la sección de equipo corresponden a los integrantes reales del proyecto y se publican con su consentimiento para esta práctica académica.</p>
+  <p>Los enlaces externos y el vídeo de YouTube incrustado en el perfil de un integrante pueden cargar contenido de terceros y quedar sujetos a sus propias políticas de privacidad.</p>
 </main>
 <footer class="site-footer">
   <p>© <span data-year></span> PrintLab 3D — Startup ficticia creada para la Práctica 2.</p>
-  <p><a href="faq.html#legal">Aviso legal</a> · <a href="faq.html#privacidad">Privacidad</a> · <a href="contacto.html">Contacto</a></p>
+  <p><a href="faq.html#condiciones">Condiciones de uso</a> · <a href="faq.html#legal">Aviso legal</a> · <a href="faq.html#privacidad">Privacidad</a> · <a href="contacto.html">Contacto</a></p>
 </footer>
 <script src="../js/main.js"></script>
 </body>
