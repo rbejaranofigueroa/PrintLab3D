@@ -10,14 +10,39 @@ TODO Zoe: he realizado el mapa de navegación de la web para mostrar como están
 # Documento de Diseño Detallado (DDD)
 
 ## 1. Diseño del producto
-TODO Nicole: producto/servicio, problema, usuarios, propuesta de valor y modelo de negocio/planes.
+PrintLab 3D es una startup ficticia que ofrece un servicio de impresión 3D bajo demanda. La idea es que cualquier persona pueda convertir un diseño digital en una pieza física sin necesidad de tener una impresora 3D en casa ni saber utilizar este tipo de tecnología.
+
+Problema que resolvemos: muchas personas tienen ideas que les gustaría convertir en objetos reales, pero no disponen de una impresora, de los materiales necesarios o de los conocimientos para hacerlo por su cuenta. Nuestro objetivo es facilitarles ese proceso.
+
+Usuarios a los que nos dirigimos:
+        - Estudiantes: para realizar maquetas, modelos y prototipos de trabajos académicos.
+
+        - Makers y aficionados: para crear figuras, accesorios y objetos personalizados.
+
+        - Pequeñas empresas: para fabricar prototipos, piezas funcionales y pequeñas series.
+
+Propuesta de valor:
+
+Queremos que la impresión 3D sea más accesible. Por eso, acompañamos al cliente durante todo el proceso: revisamos su diseño, le recomendamos el material más adecuado, realizamos la impresión y preparamos la pieza para su entrega. Así no tiene que comprar una impresora ni preocuparse por la parte técnica.
+
+Modelo de negocio:
+
+Nuestro servicio funciona bajo demanda, es decir, el cliente solicita la fabricación de una pieza y el precio se calcula según las características del proyecto. Hemos planteado tres opciones orientativas:
+
+        - Básico, desde 15 euros: para piezas pequeñas y proyectos sencillos.
+
+        - Pro, desde 35 euros: para prototipos y proyectos personalizados, con asesoramiento.
+
+        - Empresa, presupuesto personalizado: para negocios que necesitan prototipos funcionales o pequeñas series.
+
+El precio final dependerá del tamaño de la pieza, el material elegido, la complejidad del diseño y el tiempo de impresión.
 
 ## 2. Criterios de asignación de roles
 | Integrante | Rol | Justificación |
 |---|---|---|
 | Sergio | CMO | No tengo experiencia real en el mundo del marketing, más si es cierto que creo que tengo la capacidad de poder crear una web relativamente atractiva en la que un consumidor pudiera estar interesado en comprar y/o invertir|
 | Zoe | UX/UI Lead | Aunque todavía tengo poca experiencia programando ya había trabajado antes en la creación de páginas web. Me interesa especialmente el diseño y la parte visual y esta práctica me ha permitido seguir aprendiendo y mejorar mis conocimientos de HTML y CSS.|
-| Nicole | CPO | TODO |
+| Nicole | CPO | Elegí el rol de CPO porque durante mis prácticas del grado superior tuve contacto con la impresión 3D y puede ver cómo se utilizaba en diferentes proyectos. Me llamó la atención que, dependiendo de la pieza que se quiera fabricar, había que elegir distintos materiales y tener en cuenta aspectos como la colocación de las estructuras para conseguir un buen resultado. Por eso me pareció interesante participar en la parte de producto y pensar en los servicios que prdríamos ofrecer a nuestros clientes |
 | Rodrigo | CTO | Programo desde los 11 años (C#, Python y C++) y tengo experiencia en diseño 3D y en diseño y desarrollo de videojuegos, por lo que asumí la coordinación técnica: creación y organización del repositorio, estructura HTML, integración de las páginas del equipo y publicación con GitHub Pages. |
 
 ## 3. Tecnologías utilizadas
@@ -34,6 +59,8 @@ Aprendizaje (Sergio): en esta práctica he reforzado HTML5 semántico (uso de `a
 TODO resto del equipo: aprendizajes de cada uno.
 
 Aprendizaje (Zoe): durante esta práctica he aprendido a trabajar en un proyecto compartido, organizando mis cambios y teniendo en cuenta el trabajo de mis compañeros. También he aprendido a utilizar mejor GitHub Desktop, especialmente a la hora de revisar los cambios, hacer commits y sincronizar el repositorio con pull y push. Por otro lado, he podido mejorar mi forma de organizar una página web y comprobar que el diseño funcione correctamente en diferentes dispositivos.
+
+Aprendizaje (Nicole): Durante esta práctica he aprendido a organizar una idea de negocio y a pensar en las necesidades de los posibles clientes antes de definir un producto. También he mejorado mis conocimientos de HTML y CSS, especialmente al trabajar en mi página de perfil personal, donde pude aplicar estilos y organizar los diferentes elementos para conseguir el diseño que quería. Además, he aprendido a utilizar mejor GitHub Desktop para guardar mis cambios, hacer commits y subirlos al repositorio. Por último, he podido conocer mejor cómo se organiza un proyecto tecnológico cuando se trabaja en equipo y la importancia de coordinarse con los demás para conseguir un resultado común.
 
 ## 4. Selección de socios
 La elección de las empresas que forman el ecosistema de **PrintLab 3D** responde a un criterio de **complementariedad tecnológica y comercial**: en lugar de depender de un único fabricante, se han seleccionado referentes reales capaces de cubrir las distintas necesidades de un servicio de impresión 3D bajo demanda (software abierto, rapidez de fabricación, acabados industriales, integración corporativa y conexión con la industria española).
@@ -58,6 +85,10 @@ Parte técnica (Rodrigo): creé el repositorio público `PrintLab3D`, añadí co
 
 (aporte de Zoe): Me encargué de la parte visual de la web, trabajando en la hoja de estilos global (`css/style.css`) para mantener un diseño parecido en todas las páginas. También realicé la página del equipo (`public/equipo.html`), organizando los perfiles de los integrantes mediante tarjetas, y añadí un mapa de navegación visual en la página principal (`index.html`) para mostrar cómo se estructura la web. Además, incorporé una imagen de una impresora 3D en la página principal y comprobé que los elementos se vieran correctamente tanto en ordenador como en móvil. Por último, desarrollé mi perfil personal (`public/zoe.html`) con mi presentación, fotografía y enlaces.
 
+(aporte de nicole): En esta práctica me encargué de hacer la página de producto (public/producto.html), donde expliqué los servicios de impresión 3D, los materiales que utilizamos, a quién va dirigido y los precios de los diferentes planes. También hice la página Sobre nosotros (public/sobre-nosotros.html), donde añadí la misión, visión, objetivos y la historia de PrintLab 3D.
+
+Por otra parte, preparé mi perfil personal (public/nicole.html), tanto el contenido como el diseño. Para ello utilicé HTML y CSS, probando diferentes estilos hasta conseguir el resultado que quería. También trabajé en la página de contacto, añadiendo comprobaciones para que los campos obligatorios estuvieran completos y el correo electrónico tuviera un formato correcto, además de mensajes para indicar si había algún error.
+
 ## 6. Problemas encontrados durante el desarrollo
 - **El repositorio no se veía desde fuera (error 404).** Al crear el repositorio quedó como privado, y GitHub muestra un 404 a quien no tiene acceso, como si no existiera. Lo solucioné cambiando la visibilidad a público en *Settings → General → Danger Zone → Change visibility*, requisito de la práctica.
 - **GitHub Pages devolvía 404 tras activarlo.** La primera vez que accedimos a la URL pública, el sitio aún no respondía. Era el tiempo de despliegue: GitHub Pages tarda unos minutos en publicar la web la primera vez y en reflejar cada *push*, por lo que aprendimos a esperar y recargar antes de dar un cambio por fallido.
@@ -76,3 +107,5 @@ Conclusión (Sergio): esta práctica me ha permitido entender cómo la parte té
 Conclusión (Rodrigo): el mayor aprendizaje de la práctica ha sido trabajar como lo haría un equipo de desarrollo real: repartir responsabilidades por roles, mantener el proyecto siempre publicado y operativo, y registrar cada avance en el historial de Git. Empecé sin saber crear un repositorio y termino coordinando la integración técnica de una web completa publicada en internet, lo que me ha dado una visión práctica de cómo se organiza el desarrollo de software en equipo.
 
 Conclusión (Zoe): esta práctica me ha permitido aprender cómo se desarrolla una página web trabajando en equipo y cómo el diseño influye en la forma en la que los usuarios utilizan una web. He podido mejorar mis conocimientos de HTML y CSS, probar diferentes formas de organizar los elementos y adaptar el diseño para que funcione tanto en ordenador como en móvil. También he aprendido la importancia de coordinarse con los demás integrantes y de tener en cuenta el trabajo de todos para conseguir que las diferentes partes de la web tengan una apariencia coherente. En general, ha sido una experiencia que me ha ayudado a ganar confianza y a seguir aprendiendo sobre desarrollo web.
+
+Conclusion (Nicole): esta práctica me ha permitido aprender cómo se desarrolla una página web desde el principio y todo el trabajo que hay detrás. He podido poner en práctica lo que hemos visto en clase y aprender cosas nuevas mientras iba creando mis propias páginas. Una de las partes que más me ha gustado ha sido trabajar en el diseño de mi perfil y ver cómo podía cambiar su aspecto utilizando CSS. También me he dado cuenta de que trabajar en equipo es importante para organizar las tareas, compartir ideas y ayudarnos cuando surge algún problema. En general, ha sido una experiencia positiva porque he aprendido cosas nuevas, he mejorado mis conocimientos y he ganado más confianza a la hora de trabajar con HTML, CSS y JavaScript.
