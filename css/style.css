@@ -500,3 +500,266 @@ summary:focus-visible {
         box-shadow: none !important;
     }
 }
+/* lonuevo sobre nosotros */
+
+.about-page {
+    max-width: 1150px;
+    margin: 0 auto;
+    padding: 2rem;
+}
+
+.about-page h1,
+.about-page h2 {
+    line-height: 1.2;
+}
+
+.about-page h1 span,
+.about-page h2 span {
+    color: #e85d04;
+}
+
+.about-hero {
+    display: grid;
+    grid-template-columns: 1fr 1fr;
+    align-items: center;
+    gap: 2rem;
+    padding: 3rem;
+    margin-bottom: 4rem;
+    border-radius: 18px;
+    background: #242424;
+    color: white;
+}
+
+.about-hero h1 {
+    font-size: 3rem;
+    margin: 1rem 0;
+}
+
+.about-eyebrow {
+    color: #e85d04;
+    font-weight: bold;
+    font-size: .85rem;
+}
+
+.about-hero-content > p:not(.about-eyebrow) {
+    color: #ddd;
+    line-height: 1.6;
+}
+
+.about-hero-image img {
+    width: 100%;
+    height: 280px;
+    object-fit: cover;
+    border-radius: 12px;
+}
+
+.about-buttons {
+    display: flex;
+    flex-wrap: wrap;
+    gap: 1rem;
+    margin-top: 1.5rem;
+}
+
+.about-button-secondary {
+    color: white;
+    padding: .8rem 1rem;
+    border: 1px solid white;
+    border-radius: 8px;
+    text-decoration: none;
+}
+
+.about-who {
+    display: grid;
+    grid-template-columns: 1fr 1fr;
+    gap: 2rem;
+    align-items: center;
+    padding: 2.5rem;
+    margin-bottom: 3rem;
+    border-radius: 18px;
+    background: #f7f1e8;
+}
+
+.about-who p {
+    color: #555;
+    line-height: 1.7;
+}
+
+.about-who img {
+    width: 100%;
+    border-radius: 12px;
+}
+
+.about-mission {
+    display: grid;
+    grid-template-columns: 1fr 1fr;
+    gap: 1.5rem;
+    margin: 3rem 0;
+}
+
+.about-mission article {
+    padding: 2rem;
+    border: 1px solid #e5e5e5;
+    border-radius: 14px;
+    background: white;
+}
+
+.about-mission h2 {
+    color: #e85d04;
+}
+
+.about-values-section {
+    padding: 3rem;
+    margin: 4rem 0;
+    border-radius: 18px;
+    background: #242424;
+    color: white;
+}
+
+.about-values-section > h2 {
+    text-align: center;
+    margin-bottom: 2rem;
+}
+
+.about-values-grid {
+    display: grid;
+    grid-template-columns: repeat(3, 1fr);
+    gap: 1rem;
+}
+
+.about-values-grid article {
+    padding: 1.5rem;
+    border-radius: 12px;
+    background: #333;
+}
+
+.about-values-grid article span {
+    color: #ff8c42;
+    font-size: 1.8rem;
+}
+
+.about-values-grid article p {
+    color: #ddd;
+}
+
+.about-history-section {
+    padding: 3rem;
+    margin: 4rem 0;
+    border-radius: 18px;
+    background: #f7f1e8;
+}
+
+.about-history-text p {
+    color: #555;
+    line-height: 1.7;
+}
+
+.about-timeline {
+    display: grid;
+    grid-template-columns: repeat(4, 1fr);
+    gap: 1rem;
+    margin-top: 2rem;
+}
+
+.about-timeline article {
+    padding: 1.2rem;
+    border-top: 4px solid #e85d04;
+    border-radius: 10px;
+    background: white;
+}
+
+.about-timeline article span {
+    color: #e85d04;
+    font-size: 1.5rem;
+}
+
+.about-team-section {
+    padding: 3rem;
+    margin: 4rem 0 2rem;
+    border-radius: 18px;
+    background: #242424;
+    color: white;
+    text-align: center;
+}
+
+.about-team-grid {
+    display: grid;
+    grid-template-columns: repeat(4, 1fr);
+    gap: 1rem;
+    margin: 2rem 0;
+}
+
+.about-team-grid a {
+    padding: 1.5rem 1rem;
+    border-radius: 12px;
+    background: #333;
+    color: white;
+    text-decoration: none;
+}
+
+.about-team-grid a span {
+    display: inline-flex;
+    width: 55px;
+    height: 55px;
+    align-items: center;
+    justify-content: center;
+    border-radius: 50%;
+    background: #e85d04;
+    font-size: 1.4rem;
+}
+
+.about-team-grid a p {
+    color: #ddd;
+}
+
+.about-team-link {
+    color: #ff8c42;
+}
+
+@media (max-width: 700px) {
+    .about-page {
+        padding: 1rem;
+    }
+
+    .about-hero,
+    .about-who,
+    .about-mission {
+        grid-template-columns: 1fr;
+    }
+
+    .about-hero {
+        padding: 2rem;
+    }
+
+    .about-hero h1 {
+        font-size: 2.3rem;
+    }
+
+    .about-values-grid,
+    .about-timeline {
+        grid-template-columns: repeat(2, 1fr);
+    }
+
+    .about-team-grid {
+        grid-template-columns: repeat(2, 1fr);
+    }
+    .about-hero-image img {
+        height: 180px;
+        object-position: center;
+    }
+}
+
+@media (max-width: 440px) {
+    .about-values-grid,
+    .about-timeline,
+    .about-team-grid {
+        grid-template-columns: 1fr;
+    }
+
+    .about-values-section,
+    .about-history-section,
+    .about-team-section {
+        padding: 1.5rem;
+    }
+}
+
+
