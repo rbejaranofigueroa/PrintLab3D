@@ -7,6 +7,244 @@
   <title>Nicole | PrintLab 3D</title>
   <link rel="icon" type="image/svg+xml" href="../images/favicon.svg">
   <link rel="stylesheet" href="../css/style.css">
+
+  <style>
+.nicole-page {
+    max-width: 1150px;
+    margin: 0 auto;
+    padding: 2rem 1.5rem 4rem;
+}
+.nicole-hero {
+    display: grid;
+    grid-template-columns: 180px minmax(0, 1fr) 300px;
+    align-items: center;
+    gap: 2rem;
+    padding: 2.5rem;
+    margin-bottom: 2rem;
+    border-radius: 22px;
+    background-image: url("../images/cabezera_nicole.png");
+    background-size: cover;
+    background-position: center;
+    background-repeat: no-repeat;
+    color: white;
+    box-shadow: 0 12px 30px rgba(0,0,0,.15);
+}
+
+.nicole-printer {
+    width: 100%;
+    max-width: 300px;
+    height: 220px;
+    overflow: hidden;
+    border-radius: 18px;
+    background: white;
+}
+
+.nicole-printer img {
+    width: 100%;
+    height: 100%;
+    object-fit: contain;
+    display: block;
+}
+
+.nicole-portrait {
+    width: 200px;
+    height: 200px;
+    padding: 7px;
+    border: 5px solid var(--accent);
+    border-radius: 50%;
+    background: white;
+    overflow: hidden;
+}
+
+.nicole-portrait img {
+    width: 100%;
+    height: 100%;
+    object-fit: cover;
+    border-radius: 50%;
+}
+
+.nicole-intro h1 {
+    margin: 0 0 .7rem;
+    color: white;
+    font-size: clamp(2.5rem, 5vw, 4rem);
+    line-height: 1.1;
+}
+
+.nicole-role {
+    display: inline-block;
+    margin: 0 0 1rem;
+    padding: .5rem 1rem;
+    border-radius: 30px;
+    background: var(--accent);
+    color: white;
+    font-weight: 700;
+}
+
+.nicole-specialty {
+    color: #e4e8ed;
+    font-size: 1.1rem;
+}
+
+.nicole-github {
+    display: inline-block;
+    margin-top: .5rem;
+    color: #ffc092;
+    font-weight: 700;
+}
+
+.nicole-about {
+    display: grid;
+    grid-template-columns: repeat(2, minmax(0, 1fr));
+    gap: 1.5rem;
+    margin: 2rem 0 3rem;
+}
+
+.nicole-info-card {
+    padding: 1.7rem;
+    border: 1px solid var(--border);
+    border-radius: 18px;
+    background: white;
+    box-shadow: 0 8px 24px rgba(0,0,0,.06);
+}
+
+.nicole-info-card h2 {
+    margin-top: 0;
+    color: var(--text);
+    font-size: 1.5rem;
+}
+
+.nicole-info-card h2::before {
+    content: "";
+    display: inline-block;
+    width: 8px;
+    height: 25px;
+    margin-right: 12px;
+    border-radius: 5px;
+    background: var(--accent);
+    vertical-align: middle;
+}
+
+.nicole-info-card p,
+.nicole-info-card li {
+    line-height: 1.7;
+}
+
+.nicole-info-card li {
+    margin-bottom: .35rem;
+}
+
+.nicole-section-title {
+    margin-bottom: 1.5rem;
+    font-size: 2rem;
+}
+
+.nicole-section-title::before {
+    content: "";
+    display: inline-block;
+    width: 35px;
+    height: 7px;
+    margin-right: 12px;
+    border-radius: 10px;
+    background: var(--accent);
+    vertical-align: middle;
+}
+
+.nicole-cv-grid {
+    display: grid;
+    grid-template-columns: repeat(3, minmax(0, 1fr));
+    gap: 1.2rem;
+}
+
+.nicole-cv-card {
+    padding: 1.5rem;
+    border: 1px solid var(--border);
+    border-radius: 18px;
+    background: white;
+    box-shadow: 0 8px 24px rgba(0,0,0,.06);
+    transition: transform .2s ease, box-shadow .2s ease;
+}
+
+.nicole-cv-card:hover {
+    transform: translateY(-5px);
+    box-shadow: 0 14px 30px rgba(0,0,0,.1);
+}
+
+.nicole-cv-card h3 {
+    margin-top: 0;
+    color: var(--accent-dark);
+    font-size: 1.15rem;
+}
+
+.nicole-cv-card ul {
+    padding-left: 1.2rem;
+}
+
+.nicole-cv-card li {
+    margin-bottom: .8rem;
+    line-height: 1.5;
+}
+
+.nicole-links {
+    display: flex;
+    flex-wrap: wrap;
+    align-items: center;
+    gap: 1.5rem;
+    margin-top: 2rem;
+    padding: 1.5rem;
+    border: 1px solid var(--border);
+    border-radius: 18px;
+    background: white;
+    box-shadow: 0 8px 24px rgba(0,0,0,.06);
+}
+
+.nicole-links h2 {
+    margin: 0;
+}
+
+.nicole-links a {
+    color: var(--accent-dark);
+    font-weight: 700;
+}
+
+  @media (max-width: 750px) {
+    .nicole-hero {
+        grid-template-columns: 1fr;
+        text-align: center;
+        justify-items: center;
+        padding: 2rem 1.2rem;
+    }
+
+    .nicole-about {
+        grid-template-columns: 1fr;
+    }
+
+    .nicole-cv-grid {
+        grid-template-columns: 1fr;
+    }
+
+    .nicole-links {
+        flex-direction: column;
+        align-items: flex-start;
+    } 
+  }
+  .cv-title {
+    display: flex;
+    align-items: center;
+    gap: 10px;
+  }
+
+  .cv-svg {
+    width: 30px;
+    height: 30px;
+    flex-shrink: 0;
+    fill: none;
+    stroke: #ef690b;
+    stroke-width: 2;
+    stroke-linecap: round;
+    stroke-linejoin: round;
+  }
+
+  </style>
 </head>
 <body>
 <a class="skip-link" href="#contenido">Saltar al contenido</a>
@@ -24,75 +262,144 @@
     <a class="btn" href="contacto.html">Contacto</a>
   </nav>
 </header>
-<main id="contenido" tabindex="-1">
+<main id="contenido" tabindex="-1" class="nicole-page">
 
-  <h1>Nicole</h1>
-  <p><strong>CPO · Directora de Producto</strong></p>
-  <img src="../images/nicole.png" alt="Avatar de Nicole" width="240">
-<h2>Sobre mí</h2>
-<p>
-  Soy estudiante de Ingeniería Informática en la Universidad
-  Francisco de Vitoria (UFV). Mi interés por la tecnología
-  viene de mi formación anterior en informática y sistemas.
-  Durante el Grado Superior también tuve la oportunidad de
-  realizar prácticas con impresoras 3D, lo que me permitió
-  conocer de cerca el mundo de la fabricación digital.
-  Me gusta aprender cosas nuevas, enfrentarme a retos y descubrir
-  cómo la tecnología puede ayudarnos a desarrollar ideas y
-  convertirlas en proyectos reales.
-</p>
 
-<h2>Mi rol en PrintLab 3D</h2>
-<p>
-  Como CPO (Chief Product Officer), mi responsabilidad es
-  definir los productos y servicios de PrintLab 3D y pensar
-  en cómo podemos ofrecer soluciones que respondan a las
-  necesidades de nuestros clientes.
-</p>
-<ul>
-  <li>Definir los productos y servicios de la empresa.</li>
-  <li>Identificar las necesidades de los clientes.</li>
-  <li>Establecer los planes y precios.</li>
-  <li>Desarrollar la sección de productos.</li>
-  <li>Definir la misión, visión y objetivos de la startup.</li>
-  <li>Participar en el desarrollo del formulario de contacto.</li>
-</ul>
+  <section class="nicole-hero">
 
-<h2>CV resumido</h2>
+    <div class="nicole-portrait">
+      <img src="../images/nicole.png" alt="Avatar de Nicole">
+    </div>
 
-<h3>Formación académica</h3>
-<ul>
-  <li>Ingeniería Informática - Universidad Francisco de Vitoria (UFV).</li>
-  <li>Grado Superior en Administración de Sistemas Informáticos en Red (ASIR).</li>
-  <li>Bachillerato de Ciencias y Tecnología (Física y Dibujo Técnico)</li>
-</ul>
+    <div class="nicole-intro">
+      <h1>Nicole</h1>
+      <p class="nicole-role">CPO · Directora de Producto</p>
 
-<h3>Conocimientos y habilidades</h3>
-<ul>
-  <li>Fundamentos de programación.</li>
-  <li>Administración de sistemas informáticos.</li>
-  <li>Redes y sistemas operativos.</li>
-  <li>Conocimientos prácticos de impresión 3D.</li>
-  <li>Organización, creatividad y trabajo en equipo.</li>
+      <p class="nicole-specialty">
+        Ingeniería Informática | Gestión de producto |
+        Tecnología e innovación
+      </p>
 
-</ul>
+      <a class="nicole-github"
+         href="https://github.com/angynicole100-svg"
+         target="_blank" rel="noopener noreferrer">
+        GitHub: angynicole100-svg
+      </a>
+    </div>
 
-<h3>Experiencia y proyectos</h3>
-<ul>
-  <li>Experiencia práctica con impresoras 3D durante el ciclo formativo de Grado Superior.</li>
-  <li>Participación en proyectos académicos de informática y tecnología.</li>
-  <li>Desarrollo de PrintLab 3D como responsable de producto.</li>
-</ul>
+  </section>
 
-<h2>Enlaces</h2>
-<p>
-  GitHub:
-  <a href="https://github.com/angynicole100-svg"
-     target="_blank" rel="noopener noreferrer">
-    angynicole100-svg
-  </a>
-</p>
-  <p><a href="equipo.html">← Volver al equipo</a></p>
+  <section class="nicole-about">
+
+    <article class="nicole-info-card">
+      <h2>Sobre mí</h2>
+      <p>
+        Soy estudiante de Ingeniería Informática en la
+        Universidad Francisco de Vitoria (UFV). Mi interés
+        por la tecnología viene de mi formación anterior
+        en informática y sistemas. Durante el Grado Superior
+        también tuve la oportunidad de realizar prácticas
+        con impresoras 3D, lo que me permitió conocer de
+        cerca el mundo de la fabricación digital.
+      </p>
+      <p>
+        Me gusta aprender cosas nuevas, enfrentarme a retos
+        y descubrir cómo la tecnología puede ayudarnos a
+        desarrollar ideas y convertirlas en proyectos reales.
+      </p>
+    </article>
+
+    <article class="nicole-info-card">
+      <h2>Mi rol en PrintLab 3D</h2>
+      <p>
+        Como CPO (Chief Product Officer), mi responsabilidad
+        es definir los productos y servicios de PrintLab 3D
+        y pensar en cómo podemos ofrecer soluciones que
+        respondan a las necesidades de nuestros clientes.
+      </p>
+
+      <ul>
+        <li>Definir los productos y servicios.</li>
+        <li>Identificar las necesidades de los clientes.</li>
+        <li>Establecer los planes y precios.</li>
+        <li>Desarrollar la sección de productos.</li>
+        <li>Definir la misión, visión y objetivos.</li>
+        <li>Participar en el formulario de contacto.</li>
+      </ul>
+    </article>
+
+  </section>
+
+  <section class="nicole-cv">
+
+    <h2 class="nicole-section-title">CV resumido</h2>
+
+    <div class="nicole-cv-grid">
+
+      <article class="nicole-cv-card">
+        <h3 class="cv-title">
+        <svg class="cv-svg" viewBox="0 0 24 24" aria-hidden="true">
+        <path d="M2 9l10-5 10 5-10 5L2 9z"/>
+        <path d="M6 11v5c4 3 8 3 12 0v-5"/>
+        <path d="M22 9v6"/>
+        </svg>
+        Formación académica
+        </h3>
+        <ul>
+          <li>Ingeniería Informática – UFV.</li>
+          <li>Grado Superior en Administración de Sistemas Informáticos en Red (ASIR).</li>
+          <li>Bachillerato de Ciencias y Tecnología.</li>
+        </ul>
+      </article>
+
+      <article class="nicole-cv-card">
+        <h3 class="cv-title">
+        <svg class="cv-svg" viewBox="0 0 24 24" aria-hidden="true">
+        <circle cx="12" cy="12" r="3"/>
+        <path d="M19 13.5l2 1.5-2 3-2.5-1-2 1-.5 2.5h-4L9 18l-2-1-2.5 1-2-3 2-1.5v-3L2.5 9l2-3L7 7l2-1 .5-2.5h4L14 6l2 1 2.5-1 2 3-2 1.5z"/>
+        </svg>
+        Conocimientos y habilidades
+        </h3>
+        <ul>
+          <li>Fundamentos de programación.</li>
+          <li>Administración de sistemas informáticos.</li>
+          <li>Redes y sistemas operativos.</li>
+          <li>Conocimientos prácticos de impresión 3D.</li>
+          <li>Organización y trabajo en equipo.</li>
+        </ul>
+      </article>
+
+      <article class="nicole-cv-card">
+        <h3 class="cv-title">
+        <svg class="cv-svg" viewBox="0 0 24 24" aria-hidden="true">
+        <path d="M3 21V12h5v9"/>
+        <path d="M10 21V7h5v14"/>
+        <path d="M17 21V3h5v18"/>
+        </svg>
+        Experiencia y proyectos
+      </h3>
+        <ul>
+          <li>Prácticas con impresoras 3D durante el Grado Superior.</li>
+          <li>Proyectos académicos de informática y tecnología.</li>
+          <li>Desarrollo de PrintLab 3D como responsable de producto.</li>
+        </ul>
+      </article>
+
+    </div>
+
+  </section>
+
+ 
+  <section class="nicole-links">
+    <h2>Enlaces</h2>
+
+    <a href="https://github.com/angynicole100-svg"
+       target="_blank" rel="noopener noreferrer">
+      Mi perfil de GitHub
+    </a>
+
+    <a href="equipo.html">← Volver al equipo</a>
+  </section>
 
 </main>
 <footer class="site-footer">
