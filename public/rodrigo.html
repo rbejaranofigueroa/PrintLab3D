@@ -5,24 +5,26 @@
   <meta name="viewport" content="width=device-width, initial-scale=1.0">
   <meta name="description" content="Perfil de Rodrigo Bejarano Figueroa, CTO · Director de Tecnología de PrintLab 3D.">
   <title>Rodrigo Bejarano Figueroa | PrintLab 3D</title>
+  <link rel="icon" type="image/svg+xml" href="../images/favicon.svg">
   <link rel="stylesheet" href="../css/style.css">
 </head>
 <body>
+<a class="skip-link" href="#contenido">Saltar al contenido</a>
 <header class="site-header">
   <a class="logo" href="../index.html">PrintLab <span>3D</span></a>
-  <button class="menu-toggle" aria-expanded="false" aria-controls="menu">Menú</button>
+  <button class="menu-toggle" type="button" aria-label="Abrir o cerrar menú" aria-expanded="false" aria-controls="menu">Menú</button>
   <nav id="menu" class="site-nav">
     <a href="../index.html">Inicio</a>
     <a href="producto.html">Producto</a>
     <a href="sobre-nosotros.html">Sobre nosotros</a>
-    <a href="equipo.html">Equipo</a>
+    <a href="equipo.html" aria-current="page">Equipo</a>
     <a href="blog.html">Blog</a>
     <a href="socios.html">Socios</a>
     <a href="faq.html">FAQ</a>
     <a class="btn" href="contacto.html">Contacto</a>
   </nav>
 </header>
-<main>
+<main id="contenido" tabindex="-1">
   <div class="profile-page">
     <section class="profile-hero" aria-labelledby="profile-name">
       <div class="profile-intro" data-parallax="0.06">
@@ -43,7 +45,7 @@
       </div>
     </section>
 
-    <section class="profile-section profile-about" aria-labelledby="about-title">
+    <section class="profile-section" aria-labelledby="about-title">
       <div class="profile-section-heading">
         <p class="eyebrow">Un poco de contexto</p>
         <h2 id="about-title">Sobre mí</h2>
@@ -130,7 +132,7 @@
                 <h3>Cinemáticas, Blender y Unity</h3>
                 <p>El proyecto está en una fase muy temprana, centrada en las cinemáticas. Uso Blender para modelado y animación 3D y Unity como motor; el proceso también me ha llevado a trabajar diseño de niveles, iluminación, edición de vídeo y marketing.</p>
               </div>
-              <div class="profile-video project-step-video">
+              <div class="profile-video">
                 <iframe src="https://www.youtube-nocookie.com/embed/D4igwQVL9Lg" title="Tráiler de desarrollo de la Fase 1 de Tunnel Of Darkness" loading="lazy" allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture" allowfullscreen></iframe>
               </div>
             </div>

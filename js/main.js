@@ -1,9 +1,36 @@
-// Menú móvil + año automático. La validación del formulario la añade Nicole en contacto.
-document.querySelector('.menu-toggle')?.addEventListener('click', (e) => {
-  const nav = document.querySelector('.site-nav');
-  const open = nav.classList.toggle('open');
-  e.currentTarget.setAttribute('aria-expanded', open);
-});
+// Gestiona el menú móvil y mantiene su estado accesible sincronizado.
+const menuButton = document.querySelector('.menu-toggle');
+const siteNav = document.querySelector('.site-nav');
+
+if (menuButton && siteNav) {
+  const closeMenu = () => {
+    siteNav.classList.remove('open');
+    menuButton.setAttribute('aria-expanded', 'false');
+  };
+
+  menuButton.addEventListener('click', () => {
+    const open = !siteNav.classList.contains('open');
+    siteNav.classList.toggle('open', open);
+    menuButton.setAttribute('aria-expanded', String(open));
+  });
+
+  siteNav.addEventListener('click', event => {
+    if (event.target.closest('a')) closeMenu();
+  });
+
+  document.addEventListener('keydown', event => {
+    if (event.key === 'Escape' && siteNav.classList.contains('open')) {
+      closeMenu();
+      menuButton.focus();
+    }
+  });
+
+  window.addEventListener('resize', () => {
+    if (window.matchMedia('(min-width: 701px)').matches) closeMenu();
+  });
+}
+
+// Actualiza automáticamente el año del pie de página.
 document.querySelectorAll('[data-year]').forEach(el => el.textContent = new Date().getFullYear());
 
 const blogFilters = document.querySelector('.blog-filtros');
@@ -136,5 +163,48 @@ if (profile && !prefersReducedMotion) {
       timeline.classList.add('has-reveal');
       timelineSteps.forEach(step => revealObserver.observe(step));
     }
+  }
+}
+
+// Activa búsqueda, acordeón exclusivo y enlaces directos de la FAQ solo en esa página.
+const faqSearch = document.getElementById('faq-search');
+if (faqSearch) {
+  const faqItems = Array.from(document.querySelectorAll('.faq-item'));
+  const noFaqResults = document.getElementById('faq-no-results');
+
+  // Normaliza mayúsculas y acentos para que las búsquedas sean más flexibles.
+  const normalizarTexto = texto => texto
+    .normalize('NFD')
+    .replace(/[\u0300-\u036f]/g, '')
+    .toLowerCase();
+
+  faqSearch.addEventListener('input', () => {
+    const consulta = normalizarTexto(faqSearch.value.trim());
+    let preguntasVisibles = 0;
+
+    faqItems.forEach(pregunta => {
+      const coincide = normalizarTexto(pregunta.textContent).includes(consulta);
+      pregunta.hidden = !coincide;
+      if (coincide) preguntasVisibles += 1;
+    });
+
+    if (noFaqResults) noFaqResults.hidden = preguntasVisibles > 0;
+  });
+
+  // Mantiene una sola respuesta abierta a la vez.
+  faqItems.forEach(pregunta => {
+    pregunta.addEventListener('toggle', () => {
+      if (!pregunta.open) return;
+      faqItems.forEach(otraPregunta => {
+        if (otraPregunta !== pregunta) otraPregunta.open = false;
+      });
+    });
+  });
+
+  // Abre y desplaza a la pregunta indicada por el fragmento de la URL.
+  const preguntaInicial = document.getElementById(window.location.hash.slice(1));
+  if (preguntaInicial && preguntaInicial.matches('.faq-item')) {
+    preguntaInicial.open = true;
+    window.requestAnimationFrame(() => preguntaInicial.scrollIntoView());
   }
 }

@@ -23,7 +23,7 @@ TODO Nicole: producto/servicio, problema, usuarios, propuesta de valor y modelo 
 ## 3. Tecnologías utilizadas
 - **HTML5:** estructura y contenido de cada página. Usamos etiquetas semánticas (`header`, `nav`, `main`, `footer`, `section`, `article`) y una cabecera, un menú y un pie comunes para mantener la coherencia entre páginas.
 - **CSS3:** hoja global `css/style.css` compartida por todo el sitio (Zoe), con variables de color y diseño adaptable a móvil y ordenador.
-- **JavaScript:** menú adaptativo para pantallas pequeñas, año automático en el pie y validación del formulario de contacto en el cliente, sin servidor ni base de datos.
+- **JavaScript:** `js/main.js` gestiona el menú móvil, el año automático, el filtro del blog y el parallax y la timeline del perfil de Rodrigo. `js/contacto.js` valida el formulario y calcula una estimación de presupuesto en el navegador, sin servidor ni base de datos.
 - **Git y GitHub:** control de versiones colaborativo. Cada integrante trabaja desde su propia cuenta y registra sus avances en commits diferenciados, haciendo *pull* antes de trabajar para descargar los cambios de los compañeros y *push* para subir los suyos.
 - **GitHub Pages:** publicación de la web desde la rama `main`, accesible en https://rbejaranofigueroa.github.io/PrintLab3D/
 - **Visual Studio Code y GitHub Desktop:** edición del código y gestión visual de commits, *pulls* y *pushes*.
@@ -48,9 +48,9 @@ La elección de las empresas que forman el ecosistema de **PrintLab 3D** respond
 **Valor conjunto para la startup:** este ecosistema aporta credibilidad ante clientes e inversores, demuestra conocimiento real del sector de la fabricación aditiva y cubre tanto a usuarios particulares o estudiantes (coste y rapidez en FDM) como a empresas e industrias (precisión en resina, polvo SLS, CAD profesional y proyección en metal).
 
 ## 5. Descripción del trabajo realizado
-TODO entre todos: organización, reparto de tareas y proceso.
+Como equipo organizamos el trabajo por roles y repartimos las tareas según las responsabilidades de cada integrante. Antes de trabajar actualizamos la copia local con *pull*, registramos los cambios en commits diferenciados e integramos las páginas y funciones en `main`. Desde esa rama publicamos el sitio en GitHub Pages.
 
-(aporte de Sergio): Me encargué de definir la comunicación orientada al cliente en el área de socios (`public/socios.html`), mi perfil personal con fotografía real (`public/sergio.html`) y la sección de blog/novedades (`public/blog.html`) con filtrado dinámico en JavaScript (`js/blog-filter.js`), coordinándome con Zoe (UX/UI) para reutilizar la hoja global `css/style.css`, con Nicole (CPO) para alinear el mensaje de valor y con Rodrigo (CTO) para la integración de rutas y la publicación en GitHub Pages.
+(aporte de Sergio): Me encargué de definir la comunicación orientada al cliente en el área de socios (`public/socios.html`), mi perfil personal con fotografía real (`public/sergio.html`) y la sección de blog/novedades (`public/blog.html`) con filtrado dinámico en JavaScript (`js/main.js`), coordinándome con Zoe (UX/UI) para reutilizar la hoja global `css/style.css`, con Nicole (CPO) para alinear el mensaje de valor y con Rodrigo (CTO) para la integración de rutas y la publicación en GitHub Pages.
 
 Arquitectura (Rodrigo): `index.html` y `404.html` en la raíz; páginas secundarias y perfiles en `public/`; estilos en `css/`; scripts en `js/`; imágenes en `images/`; documentos en `docs/`; datos en `data/`. Las rutas de `public/` usan `../` para volver a la raíz, requisito para que los enlaces funcionen igual en local y en GitHub Pages.
 
@@ -65,9 +65,11 @@ Parte técnica (Rodrigo): creé el repositorio público `PrintLab3D`, añadí co
 - **Un archivo personal se subió al repositorio por error.** En la subida inicial incluí una guía de trabajo personal que no formaba parte de la entrega. Lo retiré en un commit posterior, junto con la publicación de mi página de perfil, y desde entonces reviso la lista de cambios de GitHub Desktop antes de cada commit.
 - **El rediseño de mi perfil se veía sin estilos tras publicarlo.** El HTML nuevo ya estaba en la web, pero el navegador seguía usando la copia en caché del CSS anterior. Comprobé que el archivo publicado en el servidor ya contenía los estilos nuevos y que el problema era la caché (GitHub Pages la renueva cada pocos minutos); con una recarga forzada (Ctrl+F5) o en ventana de incógnito el diseño se veía correctamente.
 - **Riesgo de enlaces e imágenes rotas por rutas y mayúsculas.** Al estar las páginas secundarias en `public/`, las rutas a CSS, JavaScript e imágenes deben empezar por `../`. Además, GitHub Pages distingue mayúsculas y minúsculas en los nombres de archivo, así que acordamos nombres en minúsculas (por ejemplo, `images/rodrigo.jpg`) y comprobamos cada página en la URL pública tras subirla.
+- **Imágenes pesadas.** Algunos recursos aumentan el peso de descarga: `images/Sergio.png` ocupa 1.69 MB e `images/impresora-3d.png` 1.51 MB. Conviene optimizarlos para mejorar la carga del sitio.
+- **Integración de páginas con estilos comunes.** Al unir páginas desarrolladas por separado hubo que conservar el uso de `css/style.css` y revisar las reglas compartidas para que los estilos comunes se mantuvieran coherentes entre las páginas.
 
 ## 7. Conclusiones
-TODO entre todos: producto, colaboración, decisiones técnicas y aprendizajes.
+Como equipo convertimos la propuesta ficticia de PrintLab 3D en un sitio web estático mediante el reparto de tareas por roles y la integración incremental en `main`. Las decisiones de mantener estilos compartidos, rutas relativas, funciones en el navegador y publicación en GitHub Pages dieron coherencia al producto. El proceso nos permitió practicar colaboración y coordinación técnica en un proyecto común.
 
 Conclusión (Sergio): esta práctica me ha permitido entender cómo la parte técnica y la estrategia de negocio se retroalimentan en una startup. Un buen desarrollo web pierde impacto si no comunica con claridad por qué merece la pena el producto y en qué ecosistema se apoya. Trabajar con Git en equipo me obligó además a ser más ordenado con las rutas, los nombres de archivo y los commits antes de cada entrega.
 

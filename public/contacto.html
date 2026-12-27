@@ -5,12 +5,14 @@
   <meta name="viewport" content="width=device-width, initial-scale=1.0">
   <meta name="description" content="Solicita información o una demostración de PrintLab 3D.">
   <title>Contacto | PrintLab 3D</title>
+  <link rel="icon" type="image/svg+xml" href="../images/favicon.svg">
   <link rel="stylesheet" href="../css/style.css">
 </head>
 <body>
+<a class="skip-link" href="#contenido">Saltar al contenido</a>
 <header class="site-header">
   <a class="logo" href="../index.html">PrintLab <span>3D</span></a>
-  <button class="menu-toggle" aria-expanded="false" aria-controls="menu">Menú</button>
+  <button class="menu-toggle" type="button" aria-label="Abrir o cerrar menú" aria-expanded="false" aria-controls="menu">Menú</button>
   <nav id="menu" class="site-nav">
     <a href="../index.html">Inicio</a>
     <a href="producto.html">Producto</a>
@@ -19,23 +21,86 @@
     <a href="blog.html">Blog</a>
     <a href="socios.html">Socios</a>
     <a href="faq.html">FAQ</a>
-    <a class="btn" href="contacto.html">Contacto</a>
+    <a class="btn" href="contacto.html" aria-current="page">Contacto</a>
   </nav>
 </header>
-<main>
+<main id="contenido" tabindex="-1">
 
-  <!-- Responsable: Nicole (CPO): validación JS y mensajes de error/confirmación -->
-  <h1>Contacto</h1>
+  <h1>Pide tu presupuesto</h1>
+  <p>Cuéntanos qué quieres imprimir y calcularemos una estimación orientativa al momento, sin enviar tus datos a ningún servidor.</p>
   <form id="contact-form" novalidate>
-    <label>Nombre <input name="nombre" required></label>
-    <label>Email <input name="email" type="email" required></label>
-    <label>Tipo de consulta
-      <select name="tipo"><option>Información</option><option>Presupuesto</option><option>Demostración</option><option>Colaboración</option></select>
-    </label>
-    <label>Mensaje <textarea name="mensaje" rows="5" required></textarea></label>
-    <button class="btn" type="submit">Enviar</button>
+    <label for="nombre">Nombre</label>
+    <input type="text" id="nombre" name="nombre" required autocomplete="name" minlength="2" aria-describedby="error-nombre">
+    <span class="field-error" id="error-nombre"></span>
+
+    <label for="email">Email</label>
+    <input type="email" id="email" name="email" required autocomplete="email" aria-describedby="error-email">
+    <span class="field-error" id="error-email"></span>
+
+    <label for="tipo">Tipo de consulta</label>
+    <select id="tipo" name="tipo" aria-describedby="error-tipo">
+      <option value="informacion">Información</option>
+      <option value="presupuesto" selected>Presupuesto</option>
+      <option value="demostracion">Demostración</option>
+      <option value="colaboracion">Colaboración</option>
+    </select>
+    <span class="field-error" id="error-tipo"></span>
+
+    <label for="material">Material</label>
+    <select id="material" name="material" required aria-describedby="error-material">
+      <option value="">Elige un material</option>
+      <option value="pla">PLA</option>
+      <option value="petg">PETG</option>
+      <option value="resina">Resina</option>
+    </select>
+    <span class="field-error" id="error-material"></span>
+
+    <label for="tamano">Tamaño</label>
+    <select id="tamano" name="tamano" required aria-describedby="error-tamano">
+      <option value="">Elige un tamaño</option>
+      <option value="pequena">Pequeña, hasta 10 cm</option>
+      <option value="mediana">Mediana, 10–20 cm</option>
+      <option value="grande">Grande, 20–30 cm</option>
+    </select>
+    <span class="field-error" id="error-tamano"></span>
+
+    <label for="cantidad">Cantidad</label>
+    <input type="number" id="cantidad" name="cantidad" min="1" max="100" value="1" required inputmode="numeric" aria-describedby="error-cantidad">
+    <span class="field-error" id="error-cantidad"></span>
+
+    <label for="acabado">Acabado</label>
+    <select id="acabado" name="acabado" aria-describedby="error-acabado">
+      <option value="estandar">Estándar</option>
+      <option value="pulido">Pulido</option>
+      <option value="pintado">Pintado</option>
+    </select>
+    <span class="field-error" id="error-acabado"></span>
+
+    <label for="urgencia">Plazo</label>
+    <select id="urgencia" name="urgencia" aria-describedby="error-urgencia">
+      <option value="normal">Normal, 5–7 días laborables</option>
+      <option value="urgente">Urgente, 48 h</option>
+    </select>
+    <span class="field-error" id="error-urgencia"></span>
+
+    <label for="mensaje">Mensaje</label>
+    <textarea id="mensaje" name="mensaje" rows="4" placeholder="Cuéntanos qué quieres imprimir (opcional)" aria-describedby="error-mensaje"></textarea>
+    <span class="field-error" id="error-mensaje"></span>
+
+    <input type="checkbox" id="privacidad" name="privacidad" required aria-describedby="error-privacidad" style="display:inline-block;width:auto;margin:0 .5rem 0 0;padding:0;vertical-align:middle">
+    <label for="privacidad">Acepto la <a href="faq.html#privacidad">política de privacidad</a></label>
+    <span class="field-error" id="error-privacidad"></span>
+
+    <button class="btn" type="submit">Calcular presupuesto</button>
     <p id="form-feedback" role="status" aria-live="polite"></p>
   </form>
+  <section id="presupuesto-resultado" class="budget-result" hidden>
+    <h2>Tu presupuesto estimado</h2>
+    <p id="presupuesto-detalle"></p>
+    <p id="presupuesto-precio" class="budget-price"></p>
+    <p>Esta es una estimación orientativa y no supone el envío de una solicitud real.</p>
+    <button type="button" id="presupuesto-reiniciar" class="btn btn-secondary">Hacer otro cálculo</button>
+  </section>
 
 </main>
 <footer class="site-footer">
