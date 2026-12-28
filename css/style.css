@@ -598,9 +598,14 @@ summary:focus-visible {
 
 .about-mission article {
     padding: 2rem;
-    border: 1px solid #e5e5e5;
-    border-radius: 14px;
-    background: white;
+    border: 1px solid #f0dfd0;
+    border-top: 4px solid #e85d04;
+    border-radius: 12px;
+    background:#fff8f2;
+}
+.about-mission article p {
+    color: #555;
+    line-height: 1.7;
 }
 
 .about-mission h2 {
