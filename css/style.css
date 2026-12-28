@@ -792,5 +792,18 @@ summary:focus-visible {
     color: #e85d04;
     margin-bottom: 10px;
 }
-
-
+.about-team-grid a {
+    border: 1px solid #444;
+    transition: transform 0.2s ease, box-shadow 0.2s ease;
+}
+.about-team-grid a:hover {
+    transform: translateY(-5px);
+    border-color: #e85d04;
+    box-shadow: 0 8px 18px rgba(232, 93, 4, 0.18);
+}
+.about-team-grid a span {
+    transition: transform 0.2s ease;
+}
+.about-team-grid a:hover span {
+    transform: scale(1.1);
+}
