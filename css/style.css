@@ -1603,18 +1603,16 @@ summary:focus-visible {
         gap: .7rem;
     }
 }
-/* mapa de navegación */
 
+/* mapa de navegación */
 .sitemap-section {
     margin: 4rem auto;
     padding: 2rem;
 }
-
 .sitemap-section h2 {
     font-size: 1.8rem;
     margin-bottom: .5rem;
 }
-
 .sitemap-section > p {
     color: #666;
     margin-bottom: 2rem;
@@ -1626,7 +1624,6 @@ summary:focus-visible {
     gap: 1.5rem;
     margin-top: 2rem;
 }
-
 .sitemap-home a {
     display: inline-block;
     padding: 1rem 2.5rem;
@@ -1637,14 +1634,12 @@ summary:focus-visible {
     border-radius: 12px;
     box-shadow: 0 4px 10px rgba(232, 93, 4, .18);
 }
-
 .sitemap-pages {
     display: flex;
     justify-content: center;
     flex-wrap: wrap;
     gap: .8rem;
 }
-
 .sitemap-pages a,
 .sitemap-people a {
     display: inline-block;
@@ -1656,14 +1651,12 @@ summary:focus-visible {
     border-radius: 10px;
     transition: .2s ease;
 }
-
 .sitemap-team {
     display: flex;
     flex-direction: column;
     align-items: center;
     gap: 1rem;
 }
-
 .sitemap-team > a {
     display: inline-block;
     padding: .9rem 2rem;
@@ -1673,7 +1666,6 @@ summary:focus-visible {
     font-weight: bold;
     border-radius: 10px;
 }
-
 .sitemap-people {
     display: flex;
     justify-content: center;
@@ -1687,7 +1679,6 @@ summary:focus-visible {
     color: #a9470a;
     transform: translateY(-3px);
 }
-
 .sitemap-home a:hover {
     background: #c94f00;
 }
@@ -1695,7 +1686,6 @@ summary:focus-visible {
 .sitemap-team > a:hover {
     background: #e85d04;
 }
-
 @media (max-width: 600px) {
     .sitemap-section {
         padding: 1rem;
@@ -1710,3 +1700,207 @@ summary:focus-visible {
         padding: .7rem .9rem;
     }
 }
+
+
+/* Perfil Zoe */
+.zoe-profile {
+    max-width: 1050px;
+    margin: 3rem auto;
+    padding: 0 1.5rem;
+}
+.zoe-intro {
+    display: grid;
+    grid-template-columns: 220px 1fr auto;
+    align-items: center;
+    gap: 2rem;
+    padding: 2.5rem;
+    background: #ffe2e8;
+    border-radius: 20px;
+    position: relative;
+    overflow: hidden;
+}
+.zoe-avatar {
+    background: white;
+    padding: 8px;
+    border-radius: 16px;
+}
+.zoe-avatar img {
+    display: block;
+    width: 100%;
+    border-radius: 12px;
+}
+.zoe-eyebrow {
+    color: #e85d04;
+    font-size: .8rem;
+    font-weight: bold;
+    letter-spacing: 1.2px;
+}
+.zoe-intro h1 {
+    font-size: 2.8rem;
+    margin: .5rem 0;
+}
+.zoe-intro h2 {
+    color: #e85d04;
+    margin: 0 0 1rem;
+    font-size: 1.2rem;
+}
+.zoe-intro-text > p:not(.zoe-eyebrow) {
+    color: #555;
+    line-height: 1.7;
+    max-width: 550px;
+}
+.zoe-links {
+    display: flex;
+    gap: .8rem;
+    margin-top: 1.5rem;
+}
+.zoe-links a {
+    padding: .7rem 1.2rem;
+    color: #222;
+    text-decoration: none;
+    border: 1px solid #e85d04;
+    border-radius: 9px;
+    font-weight: bold;
+}
+.zoe-links a:hover {
+    background: #e85d04;
+    color: white;
+}
+.zoe-decoration {
+    font-size: 5rem;
+    font-weight: bold;
+    color: #f5c7a5;
+}
+.zoe-info-grid {
+    display: grid;
+    grid-template-columns: 1fr 1fr;
+    gap: 1.2rem;
+    margin: 2rem 0;
+}
+.zoe-info-card {
+    padding: 2rem;
+    background: #E9D8CA;
+    border: 1px solid #D5BBA7;
+    border-radius: 16px;
+    transition: transform .3s ease, box-shadow .3s ease;
+}
+.zoe-info-card:hover {
+    transform: translateY(-6px);
+    box-shadow: 0 10px 22px rgba(80, 55, 35, .15);
+}
+.zoe-info-card h2 {
+    margin-top: .8rem;
+    font-size: 1.4rem;
+}
+.zoe-info-card p {
+    color: #555;
+    line-height: 1.7;
+}
+.zoe-card-number {
+    color: #79543D;
+    font-size: .8rem;
+    font-weight: bold;
+    letter-spacing: 1px;
+}
+.zoe-role-card {
+    background: #E9D8CA;
+    border-color: #D5BBA7;
+}
+.zoe-role-card .zoe-card-number {
+    color: #79543D;
+}
+.zoe-skills {
+    display: grid;
+    grid-template-columns: 1fr 1.5fr;
+    align-items: center;
+    gap: 2rem;
+    padding: 2rem 0;
+}
+.zoe-skills h2,
+.zoe-education h2 {
+    font-size: 1.7rem;
+}
+.zoe-skills-list {
+    display: flex;
+    flex-wrap: wrap;
+    gap: .7rem;
+}
+.zoe-skills-list span {
+    padding: .7rem 1rem;
+    background: #fff0e2;
+    color: #98420b;
+    border-radius: 8px;
+    font-size: .9rem;
+    font-weight: bold;
+}
+.zoe-education {
+    display: grid;
+    grid-template-columns: 1fr 1.5fr;
+    gap: 2rem;
+    padding: 2rem;
+    margin-top: 1rem;
+    background: #252525;
+    color: white;
+    border-radius: 16px;
+}
+.zoe-education .zoe-eyebrow {
+    color: #f6a15f;
+}
+.zoe-education-content article {
+    display: flex;
+    gap: 1rem;
+    align-items: flex-start;
+    padding: .8rem 0;
+    border-bottom: 1px solid #555;
+}
+.zoe-education-content article:last-child {
+    border-bottom: none;
+}
+.zoe-education-content article > span {
+    color: #f6a15f;
+    font-weight: bold;
+}
+.zoe-education-content h3 {
+    margin: 0 0 .4rem;
+}
+.zoe-education-content p {
+    margin: 0;
+    color: #ccc;
+    line-height: 1.5;
+}
+.zoe-back {
+    display: inline-block;
+    margin-top: 2rem;
+    color: #b94b00;
+    text-decoration: none;
+    font-weight: bold;
+}
+@media (max-width: 700px) {
+    .zoe-intro {
+        grid-template-columns: 1fr;
+        padding: 1.5rem;
+        gap: 1.2rem;
+    }
+    .zoe-avatar {
+        width: 180px;
+    }
+    .zoe-intro h1 {
+        font-size: 2.2rem;
+    }
+    .zoe-decoration {
+        display: none;
+    }
+    .zoe-info-grid {
+        grid-template-columns: 1fr;
+    }
+    .zoe-skills {
+        grid-template-columns: 1fr;
+        gap: .5rem;
+    }
+    .zoe-education {
+        grid-template-columns: 1fr;
+        gap: .5rem;
+        padding: 1.5rem;
+    }
+}
+
