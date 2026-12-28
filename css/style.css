@@ -1122,3 +1122,56 @@ summary:focus-visible {
     line-height: 1.5;
     }
 }
+
+.product-plans-grid {
+    align-items: stretch;
+    margin-top: 2rem;
+}
+.product-plan-card {
+    border: 1px solid #e8a36f;
+    border-radius: 16px;
+    background: white;
+    padding: 1.5rem;
+    transition: transform 0.2s ease, box-shadow 0.2s ease;
+}
+.product-plan-card:hover {
+    transform: translateY(-4px);
+    box-shadow: 0 8px 20px rgba(232, 93, 4, 0.1);
+}
+.product-plan-title {
+    display: flex;
+    align-items: center;
+    gap: .6rem;
+}
+.product-plan-title h3 {
+    margin: 0;
+}
+.product-plan-icon {
+    color: #e85d04;
+    font-size: 1.4rem;
+}
+.product-plan-price {
+    color: #e85d04;
+    background: #fff0e2;
+    padding: .6rem;
+    border-radius: 8px;
+}
+.product-plan-pro {
+    border: 2px solid #e85d04;
+    background: #ffe5cf;
+}
+.product-plan-label {
+    margin-left: auto;
+    padding: .3rem .6rem;
+    background: #e85d04;
+    color: white;
+    border-radius: 20px;
+    font-size: .75rem;
+    font-weight: bold;
+}
+.product-plan-card ul {
+    padding-left: 1.2rem;
+}
+.product-plan-card li {
+    margin-bottom: .4rem;
+}
