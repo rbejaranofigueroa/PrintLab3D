@@ -630,6 +630,13 @@ summary:focus-visible {
     grid-template-columns: repeat(3, 1fr);
     gap: 1rem;
 }
+.about-values-grid article {
+    transition: transform 0.2s ease, box-shadow 0.2s ease;
+}
+.about-values-grid article:hover {
+    transform: translateY(-5px);
+    box-shadow: 0 8px 20px rgba(232, 93, 4, 0.18);
+}
 
 .about-values-grid article {
     padding: 1.5rem;
