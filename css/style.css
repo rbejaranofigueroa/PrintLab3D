@@ -990,3 +990,24 @@ summary:focus-visible {
         grid-template-columns: minmax(0, 280px);
     }
 }
+/* adapte la folto de la cabecera para móviles */
+@media (max-width: 700px) {
+    .product-hero {
+        grid-template-columns: 1fr;
+        padding: 1.5rem;
+        gap: 1.5rem;
+    }
+    .product-hero-image img {
+        width: 100%;
+        height: auto;
+        max-height: 280px;
+        object-fit: contain;
+    }
+    .product-hero-buttons {
+        flex-direction: column;
+        align-items: stretch;
+    }
+    .product-hero-buttons a {
+        text-align: center;
+    }
+}
