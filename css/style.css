@@ -931,8 +931,6 @@ summary:focus-visible {
     margin-top: 2rem;
     position: relative;
 }
-
-/* Línea que une los cuatro círculos */
 .product-process-grid::before {
     content: "";
     position: absolute;
@@ -1009,5 +1007,118 @@ summary:focus-visible {
     }
     .product-hero-buttons a {
         text-align: center;
+    }
+}
+
+.product-services {
+    margin: 4rem auto;
+}
+.product-services > h2 {
+    margin-bottom: .5rem;
+}
+.product-services-intro {
+    color: var(--muted);
+    margin-bottom: 1.5rem;
+}
+.product-services-grid {
+    display: grid;
+    grid-template-columns: 170px 1fr 1.2fr;
+    gap: 1rem;
+    align-items: stretch;
+}
+
+.product-services-photo {
+    display: flex;
+    align-items: center;
+}
+.product-services-photo img {
+     width: 100%;
+    height: 220px;
+    object-fit: contain;
+    border-radius: 12px;
+    transform: none;
+}
+.product-services-card {
+    padding: 1.2rem;
+    background: white;
+    border-radius: 16px;
+    box-shadow: 0 4px 18px rgba(0, 0, 0, 0.06);
+    border: 1px solid #f0d5bd;
+}
+.product-services-card h3 {
+    margin-top: 0;
+    padding-left: .7rem;
+    border-left: 4px solid #e85d04;
+}
+.product-services-card ul {
+    padding-left: 1.2rem;
+    margin-bottom: 0;
+}
+.product-services-card li {
+    margin-bottom: .8rem;
+    color: #555;
+    line-height: 1.4;
+}
+.product-services-card li::marker {
+    color: #e85d04;
+}
+.product-material {
+    display: flex;
+    align-items: center;
+    gap: .8rem;
+    margin-bottom: .8rem;
+}
+.product-material img {
+    width: 85px;
+    height: 65px;
+    object-fit: contain;
+    flex-shrink: 0;}
+
+.product-material p {
+    color: #555;
+    line-height: 1.4;
+    margin: 0;
+}
+.product-services-note {
+    margin-top: 1rem;
+    padding: .8rem 1rem;
+    background: #fff0e2;
+    border-radius: 12px;
+    color: #555;
+    font-size: .9rem;
+}
+@media (max-width: 900px) {
+    .product-services-grid {
+        grid-template-columns: 1fr 1fr;
+    }
+
+    .product-services-photo {
+        grid-column: 1 / -1;
+        justify-content: center;
+    }
+
+    .product-services-photo img {
+        height: 150px;
+    }
+}
+@media (max-width: 600px) {
+    .product-services-grid {
+        grid-template-columns: 1fr;
+        gap: .8rem;
+    }
+
+    .product-services-photo {
+        grid-column: auto;
+    }
+
+    .product-services-photo img {
+        height: 130px;
+    }
+
+    .product-services-card {
+        padding: 1rem;
+    }
+    .product-services-note {
+    line-height: 1.5;
     }
 }
