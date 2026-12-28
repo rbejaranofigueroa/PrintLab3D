@@ -866,3 +866,46 @@ summary:focus-visible {
     background: #fff;
     color: #e85d04;
 }
+.product-info-grid {
+    display: grid;
+    grid-template-columns: repeat(3, 1fr);
+    gap: 1.5rem;
+    margin: 3rem auto;
+}
+.product-info-card {
+    background: white;
+    padding: 2rem;
+    border: 1px solid #e8a36f;
+    border-radius: 16px;
+    box-shadow: 0 5px 18px rgba(232, 93, 4, 0.08);
+    transition: transform 0.2s ease, box-shadow 0.2s ease;
+}
+.product-info-card:hover {
+    transform: translateY(-4px);
+    box-shadow: 0 10px 24px rgba(0, 0, 0, 0.08);
+}
+.product-icon {
+    display: inline-flex;
+    align-items: center;
+    justify-content: center;
+    width: 42px;
+    height: 42px;
+    margin-bottom: 1rem;
+    border-radius: 50%;
+    background: #ffe0c7;
+    color: #e85d04;
+    font-weight: bold;
+}
+.product-info-card p,
+.product-info-card li {
+    color: #555;
+    line-height: 1.6;
+}
+.product-info-card ul {
+    padding-left: 1.2rem;
+}
+@media (max-width: 750px) {
+    .product-info-grid {
+        grid-template-columns: 1fr;
+    }
+}
