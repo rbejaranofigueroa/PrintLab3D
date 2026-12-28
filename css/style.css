@@ -1361,7 +1361,6 @@ summary:focus-visible {
         text-align: center;
     }
 }
-
 .home-steps {
     display: grid;
     grid-template-columns: 0.8fr 2fr;
@@ -1476,5 +1475,131 @@ summary:focus-visible {
 
     .home-step-number > span:first-child {
         font-size: 2.3rem;
+    }
+}
+
+.home-gallery {
+    display: grid;
+    width: 100%;
+    max-width: 1100px;
+    box-sizing: border-box;
+    grid-template-columns: 0.85fr 1.1fr 1.3fr;
+    gap: 1rem;
+    align-items: stretch;
+    margin: 4rem auto;
+}
+
+.home-gallery-text {
+    min-width: 0;
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+    padding: 2rem;
+    background:#EAD9C5;
+    border-radius: 18px;
+}
+
+.home-gallery-text h2 {
+    font-size: 2rem;
+    line-height: 1.15;
+    margin-top: 0;
+}
+
+.home-gallery-line {
+    width: 65px;
+    height: 4px;
+    background: #e85d04;
+    margin: 1rem 0;
+}
+
+.home-gallery-text p {
+    color: #555;
+    line-height: 1.6;
+}
+
+.home-gallery-main,
+.home-gallery-item {
+    min-width: 0;
+    min-height: 0;
+    position: relative;
+    box-sizing: border-box;
+    padding: 7px;
+    overflow: hidden;
+    background: #e8cbb5;
+    border: 2px solid #222;
+    border-radius: 18px;
+}
+
+.home-gallery-main {
+    height: 400px;
+}
+
+.home-gallery-small {
+    min-width: 0;
+    height: 400px;
+    display: grid;
+    grid-template-columns: 1fr 1fr;
+    grid-template-rows: 1fr 1fr;
+    gap: 1rem;
+}
+
+.home-gallery-item:first-child {
+    grid-column: 1 / -1;
+}
+
+.home-gallery-main img,
+.home-gallery-item img {
+    display: block;
+    width: 100%;
+    height: 100%;
+    object-fit: cover;
+    border-radius: 11px;
+}
+
+.home-gallery-main span,
+.home-gallery-item span {
+    position: absolute;
+    bottom: 17px;
+    left: 17px;
+    padding: .7rem 1rem;
+    background: #fff0e2;
+    color: #a9470a;
+    border: 1px solid #e8a36f;
+    border-radius: 10px;
+    font-weight: bold;
+}
+@media (max-width: 900px) {
+    .home-gallery {
+        grid-template-columns: 1fr 1fr;
+    }
+
+    .home-gallery-text {
+        grid-column: 1 / -1;
+    }
+
+    .home-gallery-main,
+    .home-gallery-small {
+        height: 350px;
+    }
+}
+
+@media (max-width: 600px) {
+    .home-gallery {
+        grid-template-columns: 1fr;
+        gap: 1rem;
+    }
+
+    .home-gallery-text {
+        grid-column: auto;
+        padding: 1.5rem;
+    }
+
+    .home-gallery-main {
+        height: 280px;
+    }
+
+    .home-gallery-small {
+        height: 320px;
+        gap: .7rem;
     }
 }
