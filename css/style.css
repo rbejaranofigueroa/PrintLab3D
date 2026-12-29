@@ -2536,3 +2536,131 @@ summary:focus-visible {
         margin: 1rem;
     }
 }
+
+/* diseño faq*/
+.faq-hero {
+    display: grid;
+    grid-template-columns: 1fr 1fr;
+    background: #171717;
+    color: white;
+    margin: 2rem auto;
+    max-width: 1200px;
+    border-radius: 18px;
+    overflow: hidden;
+}
+.faq-hero-text {
+    padding: 2.5rem;
+    align-self: center;
+}
+.faq-eyebrow, .faq-hero h1 span {
+    color: #ed7200;
+}
+.faq-hero h1 {
+    font-size: 2.5rem;
+}
+.faq-hero-image img {
+    width: 100%;
+    height: 100%;
+    object-fit: cover;
+}
+.faq-content, .faq-legal {
+    max-width: 1100px;
+    margin: 2rem auto;
+    padding: 0 1rem;
+}
+.faq-search-box, .faq-item, .faq-legal-card {
+    background: white;
+    border: 1px solid #ddd;
+    border-radius: 12px;
+}
+.faq-search-box {
+    display: flex;
+    padding: .8rem 1rem;
+    margin-bottom: 1rem;
+}
+.faq-search-box span, .faq-icon, .faq-legal-icon {
+    color: #ed7200;
+}
+.faq-search-box input {
+    border: 0;
+    outline: none;
+    width: 100%;
+    padding-left: .7rem;
+}
+.faq-list {
+    display: grid;
+    gap: .7rem;
+}
+.faq-question {
+    padding: 1rem;
+    cursor: pointer;
+    font-weight: bold;
+    list-style: none;
+}
+.faq-question::after {
+    content: "+";
+    color: #ed7200;
+    float: right;
+}
+.faq-item[open] .faq-question::after {
+    content: "−";
+}
+.faq-answer {
+    padding: 0 1rem 1rem;
+    color: #555;
+    line-height: 1.6;
+}
+.faq-contact {
+    background: #fff0e2;
+    border-radius: 15px;
+    padding: 1.5rem;
+    margin-top: 2rem;
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    gap: 1rem;
+}
+.faq-legal-grid {
+    display: grid;
+    grid-template-columns: repeat(3, 1fr);
+    gap: 1rem;
+}
+.faq-legal-card {
+    padding: 1.5rem;
+}
+.faq-legal-card a, .faq-answer a {
+    color: #c65b12;
+    font-weight: bold;
+}
+.faq-legal-text {
+    margin-top: 2rem;
+    line-height: 1.6;
+}
+.faq-bottom {
+    background: #171717;
+    color: white;
+    padding: 2rem;
+    display: flex;
+    justify-content: space-around;
+    align-items: center;
+}
+.faq-bottom a {
+    background: #ed7200;
+    color: white;
+    padding: .8rem 1.2rem;
+    border-radius: 20px;
+    text-decoration: none;
+}
+@media (max-width: 750px) {
+    .faq-hero, .faq-legal-grid {
+        grid-template-columns: 1fr;
+    }
+
+    .faq-hero-text {
+        padding: 1.5rem;
+    }
+
+    .faq-contact, .faq-bottom {
+        flex-wrap: wrap;
+    }
+}
