@@ -1904,39 +1904,54 @@ summary:focus-visible {
     }
 }
 
-<<<<<<< HEAD
-/* pagina socios */
-.socios-title {
-    display: inline-block;
-    background: #e8f0e9;
-    border: 1px solid #a9c5ad;
-    border-radius: 8px;
-    padding: .5rem 1rem;
-    margin-top: .5rem;
-}
-.socios-title h1 {
-    margin: 0;
-    color: #315b45;
-    font-size: 1.8rem;
-}
+/* nuevo diseño de socios */
 .socios-page {
-    max-width: 1100px;
-    margin: 3rem auto;
-    padding: 0 2rem;
+    max-width: 1250px;
+    margin: 0 auto;
+    padding: 2rem;
 }
-.socios-intro {
+.socios-hero {
+    background: linear-gradient(110deg, #191919 55%, #302018);
+    color: white;
+    padding: 3rem;
     margin-bottom: 2rem;
+    border-radius: 18px;
+    position: relative;
+    overflow: hidden;
+    display: grid;
+    grid-template-columns: 1.2fr 1fr;
+    align-items: center;
+    gap: 2rem;
+}
+.socios-hero-text {
+    max-width: 600px;
+    position: relative;
+    z-index: 1;
+}
+.socios-hero-image {
+    display: flex;
+    justify-content: center;
+    align-items: center;
+}
+.socios-hero-image img {
+    width: 100%;
+    max-width: 430px;
+    height: 280px;
+    object-fit: contain;
 }
 .socios-eyebrow {
-    color: #b94b00;
+    color: #ff7900;
     font-weight: bold;
-    font-size: .85rem;
 }
-.socios-intro h1 {
-    font-size: 2.5rem;
+.socios-hero h1 {
+    font-size: 3rem;
+    color: white;
 }
-.socios-intro p {
-    color: #555;
+.socios-hero h1 span {
+    color: #ff7900;
+}
+.socios-hero-text > p:last-child {
+    color: #eee;
     line-height: 1.6;
 }
 .socios-grid {
@@ -1945,50 +1960,93 @@ summary:focus-visible {
     gap: 1.5rem;
 }
 .socios-card {
+    display: grid;
+    grid-template-columns: 1.2fr 1fr;
+    align-items: center;
+    gap: 1rem;
     background: white;
-    padding: 1.5rem;
+    padding: 1rem;
     border: 1px solid #ddd;
-    border-radius: 14px;
-}
-.socios-card h2 {
-    margin-top: .5rem;
-}
-.socios-number {
-    color: #06ad51;
-    font-weight: bold;
-}
-.socios-card p {
-    line-height: 1.6;
-    color: #555;
-}
-.socios-card a {
-    color: #02aa6a;
-    font-weight: bold;
-    text-decoration: none;
-}
-.socios-card a:hover {
-    text-decoration: underline;
-}
-.socios-card:hover {
-    border-color: #315b45;
-}
-.socios-card {
+    border-radius: 18px;
+    box-shadow: 0 5px 15px rgba(0, 0, 0, .07);
     transition: transform .2s ease, box-shadow .2s ease;
-    border-top: 4px solid #315b45;
 }
 .socios-card:hover {
     transform: translateY(-4px);
-    box-shadow: 0 6px 15px rgba(0, 0, 0, .08);
+    box-shadow: 0 8px 20px rgba(0, 0, 0, .12);
 }
-@media (max-width: 650px) {
+.socios-card-content {
+    padding: .5rem;
+}
+.socios-number {
+    display: inline-block;
+    background: #f47716;
+    color: white;
+    padding: .4rem .7rem;
+    border-radius: 9px;
+    font-weight: bold;
+}
+.socios-card h2 {
+    margin: .6rem 0;
+    font-size: 1.5rem;
+}
+.socios-card strong {
+    display: inline-block;
+    background: #fff0e3;
+    padding: .3rem .6rem;
+    border-radius: 15px;
+    font-size: .85rem;
+}
+.socios-card p {
+    color: #555;
+    line-height: 1.5;
+}
+.socios-card img {
+    width: 100%;
+    height: 190px;
+    object-fit: cover;
+    border-radius: 16px;
+}
+.socios-card a {
+    display: inline-block;
+    background: #f47716;
+    color: white;
+    padding: .7rem 1rem;
+    border-radius: 10px;
+    text-decoration: none;
+    font-weight: bold;
+}
+.socios-card a:hover {
+    background: #d95d00;
+}
+@media (max-width: 850px) {
     .socios-grid {
         grid-template-columns: 1fr;
     }
 }
-=======
+@media (max-width: 550px) {
+    .socios-page {
+        padding: 1rem;
+    }
+    .socios-hero {
+        padding: 1.5rem;
+        grid-template-columns: 1fr;
+    }
+    .socios-hero h1 {
+        font-size: 2.2rem;
+    }
+    .socios-card {
+        grid-template-columns: 1fr;
+    }
+    .socios-card img {
+        height: 200px;
+    }
+    .socios-hero-image img {
+    height: 200px;
+}
+}
+
 /*diseño blog*/
-
-
 .blog-page {
   width: calc(100% - 48px);
   max-width: 1210px;
