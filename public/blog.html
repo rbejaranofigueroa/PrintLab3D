@@ -7,6 +7,7 @@
   <title>Blog y novedades | PrintLab 3D</title>
   <link rel="icon" type="image/svg+xml" href="../images/favicon.svg">
   <link rel="stylesheet" href="../css/style.css">
+  
 </head>
 <body>
 <a class="skip-link" href="#contenido">Saltar al contenido</a>
@@ -25,38 +26,75 @@
   </nav>
 </header>
 
-<main id="contenido" tabindex="-1">
-  <section>
-    <h1>Blog y novedades</h1>
-    <p>Casos de uso, avances del proyecto y guías prácticas sobre impresión 3D bajo demanda.</p>
+<main id="contenido" class="blog-page" tabindex="-1">
+<section class="blog-hero">
+  <div class="blog-hero-content">
+    <p class="blog-eyebrow">// BLOG Y NOVEDADES</p>
 
-    <div class="blog-filtros" role="group" aria-label="Filtrar artículos por categoría">
-      <button type="button" data-filtro="todos" class="activo" aria-pressed="true">Todos</button>
-      <button type="button" data-filtro="casos" aria-pressed="false">Casos de uso</button>
-      <button type="button" data-filtro="empresa" aria-pressed="false">Hitos</button>
-      <button type="button" data-filtro="guias" aria-pressed="false">Guías</button>
-    </div>
-  </section>
+    <h1>
+      Ideas, proyectos y
+      <span>novedades en impresión 3D</span>
+    </h1>
+
+    <p class="blog-hero-description">
+      Descubre noticias, casos de uso y consejos
+      sobre impresión 3D con PrintLab 3D.
+    </p>
+  </div>
+
+  <div class="blog-hero-image">
+    <img src="../images/impresora-3d.png"
+         alt="Impresora 3D fabricando una pieza">
+  </div>
+</section>
+
+<section class="blog-filter-section">
+  <div class="blog-filtros" role="group"
+       aria-label="Filtrar artículos por categoría">
+    <button type="button" data-filtro="todos"
+            class="activo" aria-pressed="true">Todos</button>
+    <button type="button" data-filtro="casos"
+            aria-pressed="false">Casos de uso</button>
+    <button type="button" data-filtro="empresa"
+            aria-pressed="false">Hitos</button>
+    <button type="button" data-filtro="guias"
+            aria-pressed="false">Guías</button>
+  </div>
+</section>
 
   <section class="blog-grid" aria-label="Artículos del blog">
     <article class="post-card" data-categoria="empresa">
+      <img class="post-card-image" src="../images/blog-lanzamiento.jpg" alt="Impresora 3D fabricando una pieza naranja">
       <time datetime="2026-12-10">10 de diciembre de 2026</time>
       <h2><a class="post-card-link" href="blog-lanzamiento.html" target="_blank" rel="noopener">Lanzamos la primera versión pública de PrintLab 3D</a></h2>
       <p>Cómo nuestro equipo pasó de la idea inicial en Práctica 1 a desplegar la web corporativa en GitHub Pages.</p>
     </article>
 
     <article class="post-card" data-categoria="casos">
+      <img class="post-card-image" src="../images/blog-prototipado.jpg" alt="Piezas mecánicas impresas en 3D">
       <time datetime="2026-12-15">15 de diciembre de 2026</time>
       <h2><a class="post-card-link" href="blog-prototipado.html" target="_blank" rel="noopener">Prototipado rápido para estudiantes y pequeños estudios</a></h2>
       <p>Ejemplo práctico de cómo reducir tiempos y costes frente a tiradas industriales mínimas.</p>
     </article>
 
     <article class="post-card" data-categoria="guias">
+      <img class="post-card-image" src="../images/blog-materiales.jpg" alt="Bobinas de filamento para impresión 3D">
       <time datetime="2026-12-18">18 de diciembre de 2026</time>
       <h2><a class="post-card-link" href="blog-materiales.html" target="_blank" rel="noopener">PLA, PETG o resina: qué material elegir para tu pieza</a></h2>
       <p>Guía rápida orientada al usuario para acertar en resistencia, acabado y presupuesto antes de encargar una impresión.</p>
     </article>
   </section>
+  <section class="blog-cta">
+  <div class="blog-cta-content">
+    <p class="blog-cta-label">¿TIENES UN PROYECTO?</p>
+    <h2>¿Tienes una idea para imprimir?</h2>
+    <p>Cuéntanos tu proyecto y te ayudamos a convertirlo en realidad.</p>
+  </div>
+
+  <a href="contacto.html" class="blog-cta-button">
+    Pedir presupuesto →
+  </a>
+</section>
 </main>
 
 <footer class="site-footer">
