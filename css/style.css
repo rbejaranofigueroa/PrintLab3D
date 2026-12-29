@@ -1904,3 +1904,83 @@ summary:focus-visible {
     }
 }
 
+/* pagina socios */
+.socios-title {
+    display: inline-block;
+    background: #e8f0e9;
+    border: 1px solid #a9c5ad;
+    border-radius: 8px;
+    padding: .5rem 1rem;
+    margin-top: .5rem;
+}
+.socios-title h1 {
+    margin: 0;
+    color: #315b45;
+    font-size: 1.8rem;
+}
+.socios-page {
+    max-width: 1100px;
+    margin: 3rem auto;
+    padding: 0 2rem;
+}
+.socios-intro {
+    margin-bottom: 2rem;
+}
+.socios-eyebrow {
+    color: #b94b00;
+    font-weight: bold;
+    font-size: .85rem;
+}
+.socios-intro h1 {
+    font-size: 2.5rem;
+}
+.socios-intro p {
+    color: #555;
+    line-height: 1.6;
+}
+.socios-grid {
+    display: grid;
+    grid-template-columns: 1fr 1fr;
+    gap: 1.5rem;
+}
+.socios-card {
+    background: white;
+    padding: 1.5rem;
+    border: 1px solid #ddd;
+    border-radius: 14px;
+}
+.socios-card h2 {
+    margin-top: .5rem;
+}
+.socios-number {
+    color: #06ad51;
+    font-weight: bold;
+}
+.socios-card p {
+    line-height: 1.6;
+    color: #555;
+}
+.socios-card a {
+    color: #02aa6a;
+    font-weight: bold;
+    text-decoration: none;
+}
+.socios-card a:hover {
+    text-decoration: underline;
+}
+.socios-card:hover {
+    border-color: #315b45;
+}
+.socios-card {
+    transition: transform .2s ease, box-shadow .2s ease;
+    border-top: 4px solid #315b45;
+}
+.socios-card:hover {
+    transform: translateY(-4px);
+    box-shadow: 0 6px 15px rgba(0, 0, 0, .08);
+}
+@media (max-width: 650px) {
+    .socios-grid {
+        grid-template-columns: 1fr;
+    }
+}
