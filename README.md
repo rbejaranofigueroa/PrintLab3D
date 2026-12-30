@@ -7,6 +7,24 @@
 ## Mapa de navegación (sitemap)
 He realizado el mapa de navegación de la web para mostrar cómo están organizadas las diferentes páginas y cómo se puede acceder a ellas, incluyendo los perfiles de las personas del equipo.
 
+```text
+index.html
+├── producto
+├── sobre nosotros
+├── equipo
+│   ├── Sergio (CMO)
+│   ├── Zoe (UX/UI Lead)
+│   ├── Nicole (CPO)
+│   └── Rodrigo (CTO)
+├── blog
+│   ├── Lanzamiento
+│   ├── Prototipado
+│   └── Materiales
+├── socios
+├── FAQ/legal
+└── contacto
+```
+
 # Documento de Diseño Detallado (DDD)
 
 ## 1. Diseño del producto

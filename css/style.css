@@ -719,6 +719,50 @@ summary:focus-visible {
     color: #e85d04;
 }
 
+.about-objectives,
+.about-org {
+    margin: 3rem 0;
+}
+
+.about-objectives h2,
+.about-org h2 {
+    margin-bottom: 1.25rem;
+}
+
+.about-objectives-grid {
+    display: grid;
+    grid-template-columns: repeat(3, minmax(0, 1fr));
+    gap: 1rem;
+}
+
+.about-objectives-grid article {
+    padding: 1.5rem;
+    border: 1px solid #f0dfd0;
+    border-radius: 12px;
+    background: #fff8f2;
+}
+
+.about-objectives-grid h3 {
+    margin-top: 0;
+    color: #b84900;
+}
+
+.about-org ul {
+    margin: 0;
+    padding: 0;
+    list-style: none;
+}
+
+.about-org li {
+    padding: .85rem 0;
+    border-bottom: 1px solid #e2e2de;
+}
+
+.about-org a {
+    color: #b84900;
+    font-weight: 700;
+}
+
 .about-values-section {
     padding: 3rem;
     margin: 4rem 0;
@@ -841,7 +885,8 @@ summary:focus-visible {
 
     .about-hero,
     .about-who,
-    .about-mission {
+    .about-mission,
+    .about-objectives-grid {
         grid-template-columns: 1fr;
     }
 
@@ -2506,6 +2551,78 @@ summary:focus-visible {
     border-radius: 40% 15% 35% 15%;
 }
 
+.team-org {
+    max-width: 1150px;
+    margin: 0 auto 3rem;
+    padding: 0 2rem;
+}
+
+.team-org h2 {
+    margin-bottom: 1.25rem;
+}
+
+.org-chart {
+    padding: 1.25rem;
+    border: 1px solid #f0dfd0;
+    border-radius: 12px;
+    background: #fff8f2;
+    text-align: center;
+}
+
+.org-root,
+.org-node {
+    display: inline-block;
+    border: 1px solid #e85d04;
+    border-radius: 10px;
+    background: #fff;
+    color: #202020;
+}
+
+.org-root {
+    padding: .7rem 1.25rem;
+    font-weight: 800;
+}
+
+.org-branch {
+    position: relative;
+    display: grid;
+    grid-template-columns: repeat(4, minmax(0, 1fr));
+    gap: 1rem;
+    margin-top: 2.25rem;
+}
+
+.org-branch::before {
+    content: "";
+    position: absolute;
+    top: -1.25rem;
+    left: 12.5%;
+    width: 75%;
+    height: 1px;
+    background: #e85d04;
+}
+
+.org-node {
+    min-width: 0;
+    padding: .8rem .5rem;
+    text-decoration: none;
+}
+
+.org-node strong,
+.org-node span {
+    display: block;
+}
+
+.org-node span {
+    margin-top: .2rem;
+    color: #b84900;
+    font-size: .88rem;
+}
+
+.org-node:hover,
+.org-node:focus-visible {
+    background: #fff0e5;
+}
+
 .team-shape {
     display: flex;
     justify-content: center;
@@ -2610,6 +2727,18 @@ summary:focus-visible {
 @media (max-width: 600px) {
     .team-hero {
         padding: 1rem;
+    }
+
+    .team-org {
+        padding: 0 1rem;
+    }
+
+    .org-branch {
+        grid-template-columns: repeat(2, minmax(0, 1fr));
+    }
+
+    .org-branch::before {
+        display: none;
     }
 
     .team-hero h1 {
