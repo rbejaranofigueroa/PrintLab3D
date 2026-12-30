@@ -1499,15 +1499,13 @@ summary:focus-visible {
     }
 }
 .home-steps {
-    display: grid;
-    grid-template-columns: 0.8fr 2fr;
-    align-items: center;
-    gap: 2rem;
+    display: block;
     margin: 3rem auto;
 }
 
 .home-steps-title {
     padding: 1rem 0;
+    margin-bottom: 1.5rem;
 }
 
 .home-steps-title > p {
@@ -1586,11 +1584,6 @@ summary:focus-visible {
     margin-bottom: 0;
 }
 @media (max-width: 900px) {
-    .home-steps {
-        grid-template-columns: 1fr;
-        gap: 1.5rem;
-    }
-
     .home-steps-grid {
         grid-template-columns: repeat(3, 1fr);
     }
@@ -1752,14 +1745,14 @@ summary:focus-visible {
 }
 .sitemap-section > p {
     color: #666;
-    margin-bottom: 2rem;
+    margin-bottom: 1.25rem;
 }
 .sitemap {
     display: flex;
     flex-direction: column;
     align-items: center;
-    gap: 1.5rem;
-    margin-top: 2rem;
+    gap: .9rem;
+    margin-top: 1.25rem;
 }
 .sitemap-home a {
     display: inline-block;
@@ -1792,16 +1785,14 @@ summary:focus-visible {
     display: flex;
     flex-direction: column;
     align-items: center;
-    gap: 1rem;
+    gap: .55rem;
 }
-.sitemap-team > a {
-    display: inline-block;
-    padding: .9rem 2rem;
-    background: #252525;
-    color: white;
-    text-decoration: none;
-    font-weight: bold;
-    border-radius: 10px;
+.sitemap-team-label {
+    color: #666;
+    font-size: .78rem;
+    font-weight: 700;
+    letter-spacing: .08em;
+    text-transform: uppercase;
 }
 .sitemap-people {
     display: flex;
@@ -1820,9 +1811,6 @@ summary:focus-visible {
     background: #c94f00;
 }
 
-.sitemap-team > a:hover {
-    background: #e85d04;
-}
 @media (max-width: 600px) {
     .sitemap-section {
         padding: 1rem;
